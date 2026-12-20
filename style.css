@@ -176,23 +176,26 @@ body {
   color: #1E1E1E;
 }
 
-/* Escudo dentro do botão de equipe: acompanha a altura do texto */
-.escudo-botao {
-  width: 22px;
-  height: 22px;
+/* Escudo dentro do botão de equipe: 16px fixos */
+.botao .escudo-botao {
+  flex: none;
+  width: 16px !important;
+  height: 16px !important;
   padding: 0;
 }
 
-.escudo-botao img {
-  width: 100%;
-  height: 100%;
+.botao .escudo-botao img {
+  width: 16px !important;
+  height: 16px !important;
+  max-width: 16px;
+  max-height: 16px;
   object-fit: contain;
 }
 
-.escudo-botao .escudo-vazio {
-  width: 22px;
-  height: 22px;
-  font-size: 8px;
+.botao .escudo-botao .escudo-vazio {
+  width: 16px;
+  height: 16px;
+  font-size: 6px;
 }
 
 /* ---------- Tabela de jogos ---------- */
@@ -389,8 +392,7 @@ body {
 
   .botao { padding: 8px; }
   .botao-texto { font-size: 12px; }
-  .escudo-botao,
-  .escudo-botao .escudo-vazio { width: 18px; height: 18px; }
+
 
   .time-casa,
   .time-visitante { gap: 8px; }
