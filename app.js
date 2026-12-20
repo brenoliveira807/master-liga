@@ -34,7 +34,8 @@ const LOGOS_COMPETICOES = {
   "UEFA Champions League": "uefa-champions-league-logo-footylogos.svg",
   "UEFA Super Cup": "uefa-super-cup-logo-footylogos.svg",
   "SuperCopa da Espanha": "supercopa-de-espana-logo-footylogos.svg",
-  "International Champions Cup NA": "international-champions-cup-na.png"
+  "International Champions Cup NA": "international-champions-cup-na.png",
+  "Amistosos da Seleção": "tournaments_fifa_128x128.football-logos.cc.png"
 };
 
 const EXTENSOES = ["png", "svg", "webp", "jpg"];
