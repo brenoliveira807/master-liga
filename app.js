@@ -1,0 +1,285 @@
+// ---------- Configuração ----------
+
+// Os dois controladores de equipe. "identificador" é o nome que aparece nos registros.
+const EQUIPES = [
+  { rotulo: "Barcelona", identificador: "Barcelona" },
+  { rotulo: "Seleção Brasileira", identificador: "Brasil" }
+];
+
+// Nome do clube/seleção no registro -> arquivo dentro de "escudos/".
+// Times fora desta lista usam o nome gerado automaticamente (ex.: "Celta de Vigo" -> celta-de-vigo).
+const ESCUDOS = {
+  "Barcelona": "barcelona.football-logos.cc.png",
+  "Real Madrid": "real-madrid.football-logos.cc.png",
+  "Sevilla": "sevilla.football-logos.cc.png",
+  "Celta de Vigo": "celta.football-logos.cc.png",
+  "Internacionale": "inter.football-logos.cc.png",
+  "Brasil": "brazil-national-team.football-logos.cc.png",
+  "Espanha": "spain-national-team.football-logos.cc.png",
+  "Alemanha": "germany-national-team.football-logos.cc.png",
+  "Panathinaikos": "panathinaikos.football-logos.cc.png",
+  "Racing Genk": "genk.football-logos.cc.png",
+  "Young Boys": "switzerland_young-boys_256x256.football-logos.cc.png",
+  "Elche": "elche.football-logos.cc.png"
+};
+
+const EXTENSOES = ["png", "svg", "webp", "jpg"];
+const ROTULOS = { victory: "Vitória", draw: "Empate", defeat: "Derrota" };
+
+// Cores de cada competição (borda do logo e fundo inferior), no estilo das páginas de referência
+const PALETAS = [
+  { borda: "#A50044", fundo: "#2A0C18" },
+  { borda: "#004D98", fundo: "#07172B" },
+  { borda: "#A46B00", fundo: "#2D1F06" },
+  { borda: "#379000", fundo: "#0C190C" },
+  { borda: "#C7FF00", fundo: "#101224" }
+];
+const PALETA_SELECAO = { borda: "#FFDF00", fundo: "#0C190C" };
+
+// ---------- Utilidades ----------
+
+function slug(nome) {
+  return nome.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+
+function iniciais(nome) {
+  const palavras = nome.split(/\s+/);
+  return palavras.filter(p => p.length > 2 || palavras.length === 1)
+    .slice(0, 2).map(p => p[0].toUpperCase()).join("");
+}
+
+function criarElemento(tag, classe, texto) {
+  const el = document.createElement(tag);
+  if (classe) el.className = classe;
+  if (texto !== undefined) el.textContent = texto;
+  return el;
+}
+
+// Cria uma imagem que tenta cada caminho; se todos falharem, usa o "fallback".
+function imagem(caminhos, alt, fallback) {
+  let i = 0;
+  const img = document.createElement("img");
+  img.alt = alt;
+  img.loading = "lazy";
+  img.onerror = () => {
+    i++;
+    if (i < caminhos.length) img.src = caminhos[i];
+    else img.replaceWith(fallback());
+  };
+  img.src = caminhos[0];
+  return img;
+}
+
+// ---------- Leitura dos registros (dados.js) ----------
+
+function lerRegistros(texto) {
+  const competicoes = [];
+  let atual = null;
+  let jogo = null;
+  const reSecao = /^#([^#].*)#\s*$/;
+  const reJogo = /^(Victory|Draw|Defeat)\s*-\s*(.+?)\s+(\d+)\s*x\s*(\d+)\s+(.+?)\s*$/i;
+
+  for (const bruta of texto.split(/\r?\n/)) {
+    const linha = bruta.trim();
+    if (!linha) continue;
+
+    const s = linha.match(reSecao);
+    if (s) {
+      atual = { nome: s[1].trim(), jogos: [] };
+      competicoes.push(atual);
+      jogo = null;
+      continue;
+    }
+
+    const j = linha.match(reJogo);
+    if (j && atual) {
+      jogo = {
+        resultado: j[1].toLowerCase(),
+        mandante: j[2].trim(),
+        golsMandante: Number(j[3]),
+        golsVisitante: Number(j[4]),
+        visitante: j[5].trim(),
+        resumo: "",
+        titulo: false
+      };
+      atual.jogos.push(jogo);
+      continue;
+    }
+
+    if (jogo && linha.startsWith('"')) {
+      jogo.titulo = linha.includes("🏆");
+      jogo.resumo = linha.replace("🏆", "").trim().replace(/^"|"$/g, "");
+    }
+  }
+  return competicoes;
+}
+
+const COMPETICOES = lerRegistros(REGISTROS_MD);
+
+// ---------- Filtros ----------
+
+function pertence(jogo, equipe) {
+  return jogo.mandante.includes(equipe.identificador) || jogo.visitante.includes(equipe.identificador);
+}
+
+function jogosDaEquipe(competicao, equipe) {
+  return competicao.jogos.filter(j => pertence(j, equipe));
+}
+
+function temaDa(competicao, idx) {
+  if (competicao.nome.includes("Amistosos")) return PALETA_SELECAO;
+  return PALETAS[idx % PALETAS.length];
+}
+
+// ---------- Elementos ----------
+
+function escudoDo(nome, classeExtra) {
+  const base = ESCUDOS[nome];
+  const caminhos = base
+    ? [`escudos/${base}`]
+    : EXTENSOES.map(e => `escudos/${slug(nome)}.${e}`);
+
+  const wrapper = criarElemento("div", "img-wrapper" + (classeExtra ? " " + classeExtra : ""));
+  wrapper.appendChild(imagem(caminhos, `Escudo ${nome}`, () => criarElemento("span", "escudo-vazio", iniciais(nome))));
+  return wrapper;
+}
+
+function logoDa(competicao) {
+  const caminhos = EXTENSOES.map(e => `competicoes/${slug(competicao.nome)}.${e}`);
+  return imagem(caminhos, `Logo ${competicao.nome}`, () => criarElemento("span", "logo-monograma", iniciais(competicao.nome)));
+}
+
+function botao(texto, ativo, aoClicar, icone) {
+  const b = criarElemento("button", "botao" + (ativo ? " pressed" : ""));
+  b.type = "button";
+  b.setAttribute("aria-pressed", String(ativo));
+  if (icone) b.appendChild(icone);
+  b.appendChild(criarElemento("span", "botao-texto", texto));
+  b.addEventListener("click", aoClicar);
+  return b;
+}
+
+function nomeTime(nome, equipe, classe) {
+  const el = criarElemento("div", classe, nome);
+  if (nome.includes(equipe.identificador)) el.classList.add("meu-time");
+  return el;
+}
+
+function jogoDe(j, i, equipe) {
+  const bloco = criarElemento("div", "jogo");
+  bloco.style.setProperty("--i", i);
+
+  const linha = criarElemento("div", "matches-row");
+  linha.appendChild(criarElemento("div", `indicator indicator-${j.resultado}`));
+
+  const row = criarElemento("div", "row");
+  row.setAttribute("aria-label",
+    `${ROTULOS[j.resultado]}: ${j.mandante} ${j.golsMandante} x ${j.golsVisitante} ${j.visitante}`);
+
+  const casa = criarElemento("div", "time-casa");
+  casa.append(nomeTime(j.mandante, equipe, "nome-do-time-casa"), escudoDo(j.mandante));
+
+  const placar = criarElemento("div", "placar");
+  placar.append(
+    criarElemento("div", "ponto-casa", String(j.golsMandante)),
+    criarElemento("div", "versus", "X"),
+    criarElemento("div", "ponto-visitante", String(j.golsVisitante))
+  );
+
+  const fora = criarElemento("div", "time-visitante");
+  fora.append(escudoDo(j.visitante), nomeTime(j.visitante, equipe, "nome-do-time-fora"));
+
+  row.append(casa, placar, fora);
+  linha.appendChild(row);
+  bloco.appendChild(linha);
+
+  if (j.resumo) {
+    bloco.appendChild(criarElemento("div", "narrativa", j.resumo + (j.titulo ? " 🏆" : "")));
+  }
+  return bloco;
+}
+
+function tabelaDe(jogos, equipe) {
+  const tabela = criarElemento("div", "tabela");
+  tabela.id = "tabela";
+
+  if (!jogos.length) {
+    tabela.appendChild(criarElemento("div", "vazio", "Nenhum jogo registrado para esta equipe nesta competição."));
+    return tabela;
+  }
+
+  jogos.forEach((j, i) => tabela.appendChild(jogoDe(j, i, equipe)));
+  return tabela;
+}
+
+// ---------- Estado e renderização ----------
+
+const estado = { equipe: 0, competicao: 0 };
+
+// Reinicia a animação de entrada de um elemento já existente na página
+function reanimar(el) {
+  el.style.animation = "none";
+  void el.offsetWidth;
+  el.style.animation = "";
+}
+
+function render() {
+  const equipe = EQUIPES[estado.equipe];
+
+  // Só mostra as competições em que a equipe selecionada tem jogos
+  const disponiveis = COMPETICOES
+    .map((_, i) => i)
+    .filter(i => jogosDaEquipe(COMPETICOES[i], equipe).length > 0);
+
+  if (!disponiveis.includes(estado.competicao)) {
+    estado.competicao = disponiveis.length ? disponiveis[0] : 0;
+  }
+
+  const idx = estado.competicao;
+  const competicao = COMPETICOES[idx];
+  const jogos = jogosDaEquipe(competicao, equipe);
+  const titulos = jogos.filter(j => j.titulo).length;
+
+  const container = document.getElementById("container");
+  const tema = temaDa(competicao, idx);
+  container.style.setProperty("--cor-borda", tema.borda);
+  container.style.setProperty("--cor-fundo", tema.fundo);
+
+  document.getElementById("logo").replaceChildren(logoDa(competicao));
+  document.getElementById("nome-competicao").textContent =
+    competicao.nome + (titulos ? " 🏆" : "");
+
+  document.getElementById("nav-competicoes").replaceChildren(
+    ...disponiveis.map((i, k) => {
+      const b = botao(COMPETICOES[i].nome, i === idx, () => {
+        estado.competicao = i;
+        render();
+      });
+      b.style.setProperty("--i", k);
+      return b;
+    })
+  );
+
+  document.getElementById("nav-equipes").replaceChildren(
+    ...EQUIPES.map((e, i) => {
+      const b = botao(e.rotulo, i === estado.equipe, () => {
+        estado.equipe = i;
+        render();
+      }, escudoDo(e.identificador, "escudo-botao"));
+      b.style.setProperty("--i", i);
+      return b;
+    })
+  );
+
+  document.getElementById("equipe-nome").textContent = equipe.rotulo;
+
+  // Repete a animação de entrada do cabeçalho em cada troca
+  [".competicao", "#nav-competicoes", "#nav-equipes"].forEach(sel => reanimar(document.querySelector(sel)));
+  reanimar(document.getElementById("equipe-nome").parentElement);
+
+  // Recria a tabela para que as animações de entrada rodem a cada troca
+  document.getElementById("tabela").replaceWith(tabelaDe(jogos, equipe));
+}
+
+render();

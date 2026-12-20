@@ -8,7 +8,7 @@ Victory - Panathinaikos 1 x 2 Barcelona
 Defeat - Internacionale 3 x 2 Barcelona
 "Em partida complicada para o Barça, Inter abre ampla vantagem e chance do título internacional é perdida!" 
 
-Victory -  Racing Genk 2 x 5 Barcelona
+Victory - Racing Genk 2 x 5 Barcelona
 "Com incrível atuação de Adeyemi camisa 9, Barça da goleada mas mesmo assim não alcança o Inter na tabela!" 
 
 #UEFA Super Cup#
@@ -33,9 +33,17 @@ Victory - Sevilla 0 x 1 Barcelona
 "Golaço de Ribamar na cobrança de falta, garante vitória pro Barça fora de casa!" 
 
 
+Victory - Barcelona 2 x 0 Elche
+"Com excelente atuação de Raphinha e Fermin Lopez, Barça garante dois gols e vitória em casa!"
+
+#UEFA Champions League#
+
+Victory - Young Boys 1 x 2 Barcelona
+"Barça estréia com vitória na Champions após grande atuação de Lamin Yamal!"
+
 #Amistosos da Seleção#
 
-Victory - Brasil 0 x 1 Espanha
+Defeat - Brasil 0 x 1 Espanha
 "Joan Garcia fecha o gol no Maracanã e Brasil não consegue marcar e sofre derrota em casa pelo amistoso da FIFA!" 
 
 Victory - Brasil 3 x 2 Alemanha
