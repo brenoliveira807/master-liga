@@ -13,9 +13,10 @@ const ESCUDOS = {
   "Internacionale": "inter.football-logos.cc.png",
   "Brasil": "brazil-national-team.football-logos.cc.png",
   "Espanha": "spain-national-team.football-logos.cc.png",
-  "Alemanha": "germany-national-team.football-logos.cc.png"
-  // Panathinaikos, Racing Genk e Young Boys não têm escudo na pasta:
-  // aparecem com as iniciais até você adicionar o arquivo.
+  "Alemanha": "germany-national-team.football-logos.cc.png",
+  "Panathinaikos": "panathinaikos.football-logos.cc.png",
+  "Racing Genk": "genk.football-logos.cc.png",
+  "Young Boys": "switzerland_young-boys_256x256.football-logos.cc.png"
 };
 
 const EXTENSOES = ["png", "svg", "webp", "jpg"];
