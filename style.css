@@ -379,6 +379,42 @@ body {
   text-align: center;
 }
 
+/* ---------- Entrada animada dos elementos da página ---------- */
+
+.header-competicao > .temporada,
+.header-competicao > .competicao,
+.header-competicao > .navegador,
+.header-competicao > .temporada + * {
+  opacity: 0;
+  animation: surgir 0.6s ease forwards;
+}
+
+.header-competicao > :nth-child(1) { animation-delay: 0.1s; }
+.header-competicao > :nth-child(2) { animation-delay: 0.25s; }
+.header-competicao > :nth-child(3) { animation-delay: 0.4s; }
+.header-competicao > :nth-child(4) { animation-delay: 0.55s; }
+.header-competicao > :nth-child(5) { animation-delay: 0.7s; }
+
+.logo-competicao,
+.nome-competicao,
+.botao {
+  opacity: 0;
+  animation: surgir 0.6s ease forwards;
+}
+
+.logo-competicao { animation-delay: 0.3s; }
+.nome-competicao { animation-delay: 0.4s; }
+.botao { animation-delay: calc(var(--i, 0) * 80ms + 500ms); }
+
+/* Depois da primeira carga, trocas de competição e equipe não repetem a animação de entrada */
+body.carregado .logo-competicao,
+body.carregado .nome-competicao,
+body.carregado .botao,
+body.carregado .header-competicao > * {
+  animation: none;
+  opacity: 1;
+}
+
 /* ---------- Responsivo ---------- */
 
 @media (max-width: 720px) {

@@ -244,17 +244,25 @@ function render() {
     competicao.nome + (titulos ? " 🏆" : "");
 
   document.getElementById("nav-competicoes").replaceChildren(
-    ...disponiveis.map(i => botao(COMPETICOES[i].nome, i === idx, () => {
-      estado.competicao = i;
-      render();
-    }))
+    ...disponiveis.map((i, k) => {
+      const b = botao(COMPETICOES[i].nome, i === idx, () => {
+        estado.competicao = i;
+        render();
+      });
+      b.style.setProperty("--i", k);
+      return b;
+    })
   );
 
   document.getElementById("nav-equipes").replaceChildren(
-    ...EQUIPES.map((e, i) => botao(e.rotulo, i === estado.equipe, () => {
-      estado.equipe = i;
-      render();
-    }, escudoDo(e.identificador, "escudo-botao")))
+    ...EQUIPES.map((e, i) => {
+      const b = botao(e.rotulo, i === estado.equipe, () => {
+        estado.equipe = i;
+        render();
+      }, escudoDo(e.identificador, "escudo-botao"));
+      b.style.setProperty("--i", i);
+      return b;
+    })
   );
 
   document.getElementById("equipe-nome").textContent = equipe.rotulo;
@@ -264,3 +272,6 @@ function render() {
 }
 
 render();
+
+// Ao fim das animações de entrada, marca a página como carregada para trocas futuras não repetirem o efeito
+setTimeout(() => document.body.classList.add("carregado"), 2000);
