@@ -34,6 +34,11 @@ Victory - Barcelona 1 x 0 Celta de Vigo
 Victory - Sevilla 0 x 1 Barcelona
 "Golaço de Ribamar na cobrança de falta, garante vitória pro Barça fora de casa!"
 
+#UEFA Champions League#
+
+Victory - Young Boys 1 x 2 Barcelona
+"Barça estréia com vitória na Champions após grande atuação de Lamin Yamal!"
+
 #Amistosos da Seleção#
 
 Defeat - Brasil 0 x 1 Espanha
