@@ -26,6 +26,15 @@ const ESCUDOS = {
   "Colômbia": "colombia-national-team.football-logos.cc.png"
 };
 
+// Logo de cada competição -> arquivo dentro de "competicoes/"
+const LOGOS_COMPETICOES = {
+  "La Liga": "laliga-spain-logo-footylogos.svg",
+  "UEFA Champions League": "uefa-champions-league-logo-footylogos.svg",
+  "UEFA Super Cup": "uefa-super-cup-logo-footylogos.svg",
+  "SuperCopa da Espanha": "supercopa-de-espana-logo-footylogos.svg",
+  "International Champions Cup NA": "international-champions-cup-na.png"
+};
+
 const EXTENSOES = ["png", "svg", "webp", "jpg"];
 const ROTULOS = { victory: "Vitória", draw: "Empate", defeat: "Derrota" };
 
@@ -149,7 +158,10 @@ function escudoDo(nome, classeExtra) {
 }
 
 function logoDa(competicao) {
-  const caminhos = EXTENSOES.map(e => `competicoes/${slug(competicao.nome)}.${e}`);
+  const arquivo = LOGOS_COMPETICOES[competicao.nome];
+  const caminhos = arquivo
+    ? [`competicoes/${arquivo}`]
+    : EXTENSOES.map(e => `competicoes/${slug(competicao.nome)}.${e}`);
   return imagem(caminhos, `Logo ${competicao.nome}`, () => criarElemento("span", "logo-monograma", iniciais(competicao.nome)));
 }
 
