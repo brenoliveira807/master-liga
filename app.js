@@ -164,16 +164,6 @@ function nomeTime(nome, equipe, classe) {
   return el;
 }
 
-function faseDe(texto) {
-  const fase = criarElemento("div", "fase");
-  fase.append(
-    criarElemento("div", "line"),
-    criarElemento("div", "texto-fase-de-grupos", texto),
-    criarElemento("div", "line")
-  );
-  return fase;
-}
-
 function jogoDe(j, i, equipe) {
   const bloco = criarElemento("div", "jogo");
   bloco.style.setProperty("--i", i);
@@ -211,14 +201,6 @@ function jogoDe(j, i, equipe) {
 function tabelaDe(jogos, equipe) {
   const tabela = criarElemento("div", "tabela");
   tabela.id = "tabela";
-
-  const cont = { victory: 0, draw: 0, defeat: 0 };
-  jogos.forEach(j => cont[j.resultado]++);
-  const titulos = jogos.filter(j => j.titulo).length;
-
-  let resumo = `${jogos.length} jogos · ${cont.victory} vitórias · ${cont.draw} empates · ${cont.defeat} derrotas`;
-  if (titulos) resumo += ` · ${titulos} ${titulos > 1 ? "títulos" : "título"}`;
-  tabela.appendChild(faseDe(resumo));
 
   if (!jogos.length) {
     tabela.appendChild(criarElemento("div", "vazio", "Nenhum jogo registrado para esta equipe nesta competição."));
