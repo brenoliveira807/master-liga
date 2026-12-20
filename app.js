@@ -19,7 +19,8 @@ const ESCUDOS = {
   "Alemanha": "germany-national-team.football-logos.cc.png",
   "Panathinaikos": "panathinaikos.football-logos.cc.png",
   "Racing Genk": "genk.football-logos.cc.png",
-  "Young Boys": "switzerland_young-boys_256x256.football-logos.cc.png"
+  "Young Boys": "switzerland_young-boys_256x256.football-logos.cc.png",
+  "Elche": "elche.football-logos.cc.png"
 };
 
 const EXTENSOES = ["png", "svg", "webp", "jpg"];
