@@ -23,7 +23,9 @@ const ESCUDOS = {
   "Elche": "elche.football-logos.cc.png",
   "Girona": "girona.football-logos.cc.png",
   "Juventus": "juventus.football-logos.cc.png",
-  "Colômbia": "colombia-national-team.football-logos.cc.png"
+  "Colômbia": "colombia-national-team.football-logos.cc.png",
+  "Deportivo Alavés": "deportivo.football-logos.cc.png",
+  "Sabadell": "sabadell.football-logos.cc.png"
 };
 
 // Logo de cada competição -> arquivo dentro de "competicoes/"
