@@ -1,0 +1,123 @@
+:root {
+  --bg: #f4f5f9;
+  --card: #ffffff;
+  --texto: #1c2030;
+  --suave: #667;
+  --borda: #e1e4ee;
+  --destaque: #a50044;
+  --v: #1e9e55;
+  --e: #e0a100;
+  --d: #d33a3a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12141c;
+    --card: #1b1e2a;
+    --texto: #eceef5;
+    --suave: #9aa0b5;
+    --borda: #2b3042;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--texto);
+  line-height: 1.45;
+}
+
+.topo {
+  background: linear-gradient(135deg, #004d98, var(--destaque));
+  color: #fff;
+  padding: 28px 16px 22px;
+  text-align: center;
+}
+.topo h1 { margin: 0; font-size: 1.9rem; }
+.topo .sub { margin: 4px 0 16px; opacity: .85; }
+
+.resumo { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.resumo .item {
+  background: rgba(255, 255, 255, .15);
+  border-radius: 999px;
+  padding: 4px 14px;
+  font-size: .9rem;
+}
+
+main { max-width: 960px; margin: 0 auto; padding: 16px; }
+
+.competicao { margin-bottom: 28px; }
+.competicao h2 { font-size: 1.15rem; margin: 0 0 8px; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .08);
+}
+th, td { padding: 10px 12px; text-align: left; vertical-align: middle; }
+thead th { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--suave); border-bottom: 1px solid var(--borda); }
+tbody tr + tr td { border-top: 1px solid var(--borda); }
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  font-size: .8rem;
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #fff; opacity: .9; }
+.victory .badge { background: var(--v); }
+.draw .badge { background: var(--e); }
+.defeat .badge { background: var(--d); }
+
+tbody tr.victory { box-shadow: inset 4px 0 0 var(--v); }
+tbody tr.draw { box-shadow: inset 4px 0 0 var(--e); }
+tbody tr.defeat { box-shadow: inset 4px 0 0 var(--d); }
+
+.time { display: flex; align-items: center; gap: 8px; }
+.time.meu .nome { font-weight: 700; }
+.escudo { width: 30px; height: 30px; object-fit: contain; flex: none; }
+.escudo-vazio {
+  width: 30px; height: 30px; flex: none;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: var(--borda);
+  color: var(--suave);
+  font-size: .7rem; font-weight: 700;
+}
+
+.placar { font-weight: 800; font-size: 1.1rem; text-align: center; white-space: nowrap; }
+.resumo-jogo { color: var(--suave); font-size: .9rem; }
+.taca { margin-left: 4px; }
+
+.rodape { text-align: center; color: var(--suave); font-size: .85rem; padding: 20px 16px 32px; }
+
+/* Layout responsivo: cada jogo vira um cartão em telas pequenas */
+@media (max-width: 720px) {
+  table, tbody, tr, td { display: block; width: 100%; }
+  thead { display: none; }
+  table { background: none; box-shadow: none; }
+  tbody tr {
+    background: var(--card);
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 6px 0;
+    box-shadow: inset 4px 0 0 var(--borda), 0 1px 4px rgba(0, 0, 0, .08);
+  }
+  tbody tr.victory { box-shadow: inset 4px 0 0 var(--v), 0 1px 4px rgba(0, 0, 0, .08); }
+  tbody tr.draw { box-shadow: inset 4px 0 0 var(--e), 0 1px 4px rgba(0, 0, 0, .08); }
+  tbody tr.defeat { box-shadow: inset 4px 0 0 var(--d), 0 1px 4px rgba(0, 0, 0, .08); }
+  tbody tr + tr td { border-top: none; }
+  td { padding: 5px 14px; }
+  .placar { text-align: left; font-size: 1.3rem; }
+}
