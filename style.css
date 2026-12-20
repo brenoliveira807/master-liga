@@ -176,6 +176,25 @@ body {
   color: #1E1E1E;
 }
 
+/* Escudo dentro do botão de equipe: acompanha a altura do texto */
+.escudo-botao {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+}
+
+.escudo-botao img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.escudo-botao .escudo-vazio {
+  width: 26px;
+  height: 26px;
+  font-size: 9px;
+}
+
 /* ---------- Tabela de jogos ---------- */
 
 .tabela {
@@ -370,6 +389,8 @@ body {
 
   .botao { padding: 8px; }
   .botao-texto { font-size: 12px; }
+  .escudo-botao,
+  .escudo-botao .escudo-vazio { width: 20px; height: 20px; }
 
   .time-casa,
   .time-visitante { gap: 8px; }

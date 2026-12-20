@@ -134,13 +134,13 @@ function temaDa(competicao, idx) {
 
 // ---------- Elementos ----------
 
-function escudoDo(nome) {
+function escudoDo(nome, classeExtra) {
   const base = ESCUDOS[nome];
   const caminhos = base
     ? [`escudos/${base}`]
     : EXTENSOES.map(e => `escudos/${slug(nome)}.${e}`);
 
-  const wrapper = criarElemento("div", "img-wrapper");
+  const wrapper = criarElemento("div", "img-wrapper" + (classeExtra ? " " + classeExtra : ""));
   wrapper.appendChild(imagem(caminhos, `Escudo ${nome}`, () => criarElemento("span", "escudo-vazio", iniciais(nome))));
   return wrapper;
 }
@@ -150,10 +150,11 @@ function logoDa(competicao) {
   return imagem(caminhos, `Logo ${competicao.nome}`, () => criarElemento("span", "logo-monograma", iniciais(competicao.nome)));
 }
 
-function botao(texto, ativo, aoClicar) {
+function botao(texto, ativo, aoClicar, icone) {
   const b = criarElemento("button", "botao" + (ativo ? " pressed" : ""));
   b.type = "button";
   b.setAttribute("aria-pressed", String(ativo));
+  if (icone) b.appendChild(icone);
   b.appendChild(criarElemento("span", "botao-texto", texto));
   b.addEventListener("click", aoClicar);
   return b;
@@ -253,7 +254,7 @@ function render() {
     ...EQUIPES.map((e, i) => botao(e.rotulo, i === estado.equipe, () => {
       estado.equipe = i;
       render();
-    }))
+    }, escudoDo(e.identificador, "escudo-botao")))
   );
 
   document.getElementById("equipe-nome").textContent = equipe.rotulo;
