@@ -178,8 +178,8 @@ body {
 
 /* Escudo dentro do botão de equipe: acompanha a altura do texto */
 .escudo-botao {
-  width: 26px;
-  height: 26px;
+  width: 22px;
+  height: 22px;
   padding: 0;
 }
 
@@ -190,9 +190,9 @@ body {
 }
 
 .escudo-botao .escudo-vazio {
-  width: 26px;
-  height: 26px;
-  font-size: 9px;
+  width: 22px;
+  height: 22px;
+  font-size: 8px;
 }
 
 /* ---------- Tabela de jogos ---------- */
@@ -390,7 +390,7 @@ body {
   .botao { padding: 8px; }
   .botao-texto { font-size: 12px; }
   .escudo-botao,
-  .escudo-botao .escudo-vazio { width: 20px; height: 20px; }
+  .escudo-botao .escudo-vazio { width: 18px; height: 18px; }
 
   .time-casa,
   .time-visitante { gap: 8px; }
