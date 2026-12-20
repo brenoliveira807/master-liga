@@ -38,10 +38,19 @@ Victory - Barcelona 2 x 0 Elche
 Victory - Sabadell 1 x 2 Barcelona
 "Vitinha mete um golaço na cobrança de falta e garante vitória para o Barça fora de casa!"
 
+Victory - Barcelona 2 x 0 Deportivo Alavés
+"Golaço de Fermin Lopez logo no começo da partida garante vitória pro Barça que alcança liderança do campeonato espanhol!"
+
+Victory - Girona 1 x 3 Barcelona
+"Excelente atuação de menino Ribamar com direito a golaço na bola parada garante vitória pro Barça fora de casa!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
 "Barça estréia com vitória na Champions após grande atuação de Lamin Yamal!"
+
+Victory - Barcelona 2 x 2 Juventus
+"Jogo disputado em casa, mas Fermin Lopez e Lamin Yamal garantem empate!"
 
 #Amistosos da Seleção#
 
@@ -50,3 +59,6 @@ Defeat - Brasil 0 x 1 Espanha
 
 Victory - Brasil 3 x 2 Alemanha
 "Em belíssimo espetáculo no Maracanã, Alemanha abre placar mas João Pedro marca duas vezes e garante vitória de virada!" 
+
+Victory - Brasil 4 x 0 Colômbia
+"Com bela atuação de Vini Jr e elenco, Brasil da goleada em casa pelo amistoso da FIFA!" 
