@@ -1,23 +1,44 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Master Liga 29 - Registros</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Liga 29 - Registros</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topo">
-    <h1>Master Liga 29</h1>
-    <p class="sub">Registros de resultados: Barcelona e Seleção Brasileira</p>
-    <div class="resumo" id="resumo"></div>
-  </header>
+    <div class="container" id="container">
+        <div class="header-competicao">
+            <div class="temporada">
+                <div class="line"></div>
+                <div class="texto-temporada">Temporada 2029</div>
+            </div>
 
-  <main id="conteudo"></main>
+            <div class="competicao">
+                <div class="logo-competicao" id="logo"></div>
+                <div class="nome-competicao" id="nome-competicao"></div>
+            </div>
 
-  <footer class="rodape">Edite o arquivo <code>dados.js</code> para atualizar os registros.</footer>
+            <!-- Navegador de competições -->
+            <div class="navegador" id="nav-competicoes" role="group" aria-label="Competições"></div>
 
-  <script src="dados.js"></script>
-  <script src="app.js"></script>
+            <!-- Navegador clube / seleção -->
+            <div class="navegador" id="nav-equipes" role="group" aria-label="Clube ou seleção"></div>
+
+            <div class="temporada">
+                <div class="texto-temporada" id="equipe-nome"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+
+        <div class="tabela" id="tabela"></div>
+    </div>
+
+    <script src="dados.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>

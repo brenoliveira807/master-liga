@@ -1,10 +1,13 @@
-// Times que você treina (aparecem em negrito)
-const MEUS_TIMES = ["Barcelona", "Brasil"];
+// ---------- Configuração ----------
 
-// Associação nome do clube -> nome do arquivo de imagem na pasta "escudos/".
-// Se o clube não estiver aqui, o nome do arquivo é gerado a partir do nome
-// (minúsculas, sem acento, espaços viram hífen): "Celta de Vigo" -> celta-de-vigo
-// A extensão é opcional: a página tenta .png, .svg, .webp e .jpg.
+// Os dois controladores de equipe. "identificador" é o nome que aparece nos registros.
+const EQUIPES = [
+  { rotulo: "Barcelona", identificador: "Barcelona" },
+  { rotulo: "Seleção Brasileira", identificador: "Brasil" }
+];
+
+// Nome do clube/seleção no registro -> arquivo dentro de "escudos/".
+// Times fora desta lista usam o nome gerado automaticamente (ex.: "Celta de Vigo" -> celta-de-vigo).
 const ESCUDOS = {
   "Barcelona": "barcelona.football-logos.cc.png",
   "Real Madrid": "real-madrid.football-logos.cc.png",
@@ -22,17 +25,53 @@ const ESCUDOS = {
 const EXTENSOES = ["png", "svg", "webp", "jpg"];
 const ROTULOS = { victory: "Vitória", draw: "Empate", defeat: "Derrota" };
 
+// Cores de cada competição (borda do logo e fundo inferior), no estilo das páginas de referência
+const PALETAS = [
+  { borda: "#A50044", fundo: "#2A0C18" },
+  { borda: "#004D98", fundo: "#07172B" },
+  { borda: "#A46B00", fundo: "#2D1F06" },
+  { borda: "#379000", fundo: "#0C190C" },
+  { borda: "#C7FF00", fundo: "#101224" }
+];
+const PALETA_SELECAO = { borda: "#FFDF00", fundo: "#0C190C" };
+
+// ---------- Utilidades ----------
+
 function slug(nome) {
   return nome.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
     .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
 
 function iniciais(nome) {
-  return nome.split(/\s+/).filter(p => p.length > 2 || nome.split(/\s+/).length === 1)
+  const palavras = nome.split(/\s+/);
+  return palavras.filter(p => p.length > 2 || palavras.length === 1)
     .slice(0, 2).map(p => p[0].toUpperCase()).join("");
 }
 
-// Converte o texto do .md em uma lista de competições com seus jogos
+function criarElemento(tag, classe, texto) {
+  const el = document.createElement(tag);
+  if (classe) el.className = classe;
+  if (texto !== undefined) el.textContent = texto;
+  return el;
+}
+
+// Cria uma imagem que tenta cada caminho; se todos falharem, usa o "fallback".
+function imagem(caminhos, alt, fallback) {
+  let i = 0;
+  const img = document.createElement("img");
+  img.alt = alt;
+  img.loading = "lazy";
+  img.onerror = () => {
+    i++;
+    if (i < caminhos.length) img.src = caminhos[i];
+    else img.replaceWith(fallback());
+  };
+  img.src = caminhos[0];
+  return img;
+}
+
+// ---------- Leitura dos registros (dados.js) ----------
+
 function lerRegistros(texto) {
   const competicoes = [];
   let atual = null;
@@ -75,119 +114,169 @@ function lerRegistros(texto) {
   return competicoes;
 }
 
-function criarEscudo(nome) {
-  const base = ESCUDOS[nome] || slug(nome);
-  const temExt = /\.(png|svg|webp|jpg|jpeg)$/i.test(base);
-  const tentativas = temExt ? [base] : EXTENSOES.map(e => `${base}.${e}`);
-  let i = 0;
+const COMPETICOES = lerRegistros(REGISTROS_MD);
 
-  const img = document.createElement("img");
-  img.className = "escudo";
-  img.alt = `Escudo ${nome}`;
-  img.loading = "lazy";
-  img.src = `escudos/${tentativas[i]}`;
-  img.onerror = () => {
-    i++;
-    if (i < tentativas.length) {
-      img.src = `escudos/${tentativas[i]}`;
-    } else {
-      const vazio = document.createElement("span");
-      vazio.className = "escudo-vazio";
-      vazio.textContent = iniciais(nome);
-      vazio.title = nome;
-      img.replaceWith(vazio);
-    }
-  };
-  return img;
+// ---------- Filtros ----------
+
+function pertence(jogo, equipe) {
+  return jogo.mandante.includes(equipe.identificador) || jogo.visitante.includes(equipe.identificador);
 }
 
-function criarTime(nome) {
-  const div = document.createElement("div");
-  div.className = "time" + (MEUS_TIMES.includes(nome) ? " meu" : "");
-  div.appendChild(criarEscudo(nome));
-  const span = document.createElement("span");
-  span.className = "nome";
-  span.textContent = nome;
-  div.appendChild(span);
-  return div;
+function jogosDaEquipe(competicao, equipe) {
+  return competicao.jogos.filter(j => pertence(j, equipe));
 }
 
-function celula(filho, classe) {
-  const td = document.createElement("td");
-  if (classe) td.className = classe;
-  td.appendChild(filho);
-  return td;
+function temaDa(competicao, idx) {
+  if (competicao.nome.includes("Amistosos")) return PALETA_SELECAO;
+  return PALETAS[idx % PALETAS.length];
 }
 
-function renderizar(competicoes) {
-  const raiz = document.getElementById("conteudo");
-  const total = { jogos: 0, victory: 0, draw: 0, defeat: 0, titulos: 0 };
+// ---------- Elementos ----------
 
-  for (const comp of competicoes) {
-    const sec = document.createElement("section");
-    sec.className = "competicao";
-    const h2 = document.createElement("h2");
-    h2.textContent = comp.nome;
-    sec.appendChild(h2);
+function escudoDo(nome) {
+  const base = ESCUDOS[nome];
+  const caminhos = base
+    ? [`escudos/${base}`]
+    : EXTENSOES.map(e => `escudos/${slug(nome)}.${e}`);
 
-    const tabela = document.createElement("table");
-    tabela.innerHTML = "<thead><tr><th>Resultado</th><th>Mandante</th><th>Placar</th><th>Visitante</th><th>Resumo</th></tr></thead>";
-    const corpo = document.createElement("tbody");
+  const wrapper = criarElemento("div", "img-wrapper");
+  wrapper.appendChild(imagem(caminhos, `Escudo ${nome}`, () => criarElemento("span", "escudo-vazio", iniciais(nome))));
+  return wrapper;
+}
 
-    for (const j of comp.jogos) {
-      total.jogos++;
-      total[j.resultado]++;
-      if (j.titulo) total.titulos++;
+function logoDa(competicao) {
+  const caminhos = EXTENSOES.map(e => `competicoes/${slug(competicao.nome)}.${e}`);
+  return imagem(caminhos, `Logo ${competicao.nome}`, () => criarElemento("span", "logo-monograma", iniciais(competicao.nome)));
+}
 
-      const tr = document.createElement("tr");
-      tr.className = j.resultado;
+function botao(texto, ativo, aoClicar) {
+  const b = criarElemento("button", "botao" + (ativo ? " pressed" : ""));
+  b.type = "button";
+  b.setAttribute("aria-pressed", String(ativo));
+  b.appendChild(criarElemento("span", "botao-texto", texto));
+  b.addEventListener("click", aoClicar);
+  return b;
+}
 
-      const badge = document.createElement("span");
-      badge.className = "badge";
-      badge.textContent = ROTULOS[j.resultado];
+function nomeTime(nome, equipe, classe) {
+  const el = criarElemento("div", classe, nome);
+  if (nome.includes(equipe.identificador)) el.classList.add("meu-time");
+  return el;
+}
 
-      const placar = document.createElement("span");
-      placar.textContent = `${j.golsMandante} x ${j.golsVisitante}`;
+function faseDe(texto) {
+  const fase = criarElemento("div", "fase");
+  fase.append(
+    criarElemento("div", "line"),
+    criarElemento("div", "texto-fase-de-grupos", texto),
+    criarElemento("div", "line")
+  );
+  return fase;
+}
 
-      const resumo = document.createElement("span");
-      resumo.className = "resumo-jogo";
-      resumo.textContent = j.resumo;
-      if (j.titulo) {
-        const taca = document.createElement("span");
-        taca.className = "taca";
-        taca.textContent = "🏆";
-        resumo.appendChild(taca);
-      }
+function jogoDe(j, i, equipe) {
+  const bloco = criarElemento("div", "jogo");
+  bloco.style.setProperty("--i", i);
 
-      tr.append(
-        celula(badge),
-        celula(criarTime(j.mandante)),
-        celula(placar, "placar"),
-        celula(criarTime(j.visitante)),
-        celula(resumo)
-      );
-      corpo.appendChild(tr);
-    }
+  const linha = criarElemento("div", "matches-row");
+  linha.appendChild(criarElemento("div", `indicator indicator-${j.resultado}`));
 
-    tabela.appendChild(corpo);
-    sec.appendChild(tabela);
-    raiz.appendChild(sec);
+  const row = criarElemento("div", "row");
+  row.setAttribute("aria-label",
+    `${ROTULOS[j.resultado]}: ${j.mandante} ${j.golsMandante} x ${j.golsVisitante} ${j.visitante}`);
+
+  const casa = criarElemento("div", "time-casa");
+  casa.append(nomeTime(j.mandante, equipe, "nome-do-time-casa"), escudoDo(j.mandante));
+
+  const placar = criarElemento("div", "placar");
+  placar.append(
+    criarElemento("div", "ponto-casa", String(j.golsMandante)),
+    criarElemento("div", "versus", "X"),
+    criarElemento("div", "ponto-visitante", String(j.golsVisitante))
+  );
+
+  const fora = criarElemento("div", "time-visitante");
+  fora.append(escudoDo(j.visitante), nomeTime(j.visitante, equipe, "nome-do-time-fora"));
+
+  row.append(casa, placar, fora);
+  linha.appendChild(row);
+  bloco.appendChild(linha);
+
+  if (j.resumo) {
+    bloco.appendChild(criarElemento("div", "narrativa", j.resumo + (j.titulo ? " 🏆" : "")));
+  }
+  return bloco;
+}
+
+function tabelaDe(jogos, equipe) {
+  const tabela = criarElemento("div", "tabela");
+  tabela.id = "tabela";
+
+  const cont = { victory: 0, draw: 0, defeat: 0 };
+  jogos.forEach(j => cont[j.resultado]++);
+  const titulos = jogos.filter(j => j.titulo).length;
+
+  let resumo = `${jogos.length} jogos · ${cont.victory} vitórias · ${cont.draw} empates · ${cont.defeat} derrotas`;
+  if (titulos) resumo += ` · ${titulos} ${titulos > 1 ? "títulos" : "título"}`;
+  tabela.appendChild(faseDe(resumo));
+
+  if (!jogos.length) {
+    tabela.appendChild(criarElemento("div", "vazio", "Nenhum jogo registrado para esta equipe nesta competição."));
+    return tabela;
   }
 
-  const resumo = document.getElementById("resumo");
-  const itens = [
-    `${total.jogos} jogos`,
-    `${total.victory} vitórias`,
-    `${total.draw} empates`,
-    `${total.defeat} derrotas`,
-    `${total.titulos} 🏆 títulos`
-  ];
-  for (const t of itens) {
-    const d = document.createElement("span");
-    d.className = "item";
-    d.textContent = t;
-    resumo.appendChild(d);
-  }
+  jogos.forEach((j, i) => tabela.appendChild(jogoDe(j, i, equipe)));
+  return tabela;
 }
 
-renderizar(lerRegistros(REGISTROS_MD));
+// ---------- Estado e renderização ----------
+
+const estado = { equipe: 0, competicao: 0 };
+
+function render() {
+  const equipe = EQUIPES[estado.equipe];
+
+  // Só mostra as competições em que a equipe selecionada tem jogos
+  const disponiveis = COMPETICOES
+    .map((_, i) => i)
+    .filter(i => jogosDaEquipe(COMPETICOES[i], equipe).length > 0);
+
+  if (!disponiveis.includes(estado.competicao)) {
+    estado.competicao = disponiveis.length ? disponiveis[0] : 0;
+  }
+
+  const idx = estado.competicao;
+  const competicao = COMPETICOES[idx];
+  const jogos = jogosDaEquipe(competicao, equipe);
+  const titulos = jogos.filter(j => j.titulo).length;
+
+  const container = document.getElementById("container");
+  const tema = temaDa(competicao, idx);
+  container.style.setProperty("--cor-borda", tema.borda);
+  container.style.setProperty("--cor-fundo", tema.fundo);
+
+  document.getElementById("logo").replaceChildren(logoDa(competicao));
+  document.getElementById("nome-competicao").textContent =
+    competicao.nome + (titulos ? " 🏆" : "");
+
+  document.getElementById("nav-competicoes").replaceChildren(
+    ...disponiveis.map(i => botao(COMPETICOES[i].nome, i === idx, () => {
+      estado.competicao = i;
+      render();
+    }))
+  );
+
+  document.getElementById("nav-equipes").replaceChildren(
+    ...EQUIPES.map((e, i) => botao(e.rotulo, i === estado.equipe, () => {
+      estado.equipe = i;
+      render();
+    }))
+  );
+
+  document.getElementById("equipe-nome").textContent = equipe.rotulo;
+
+  // Recria a tabela para que as animações de entrada rodem a cada troca
+  document.getElementById("tabela").replaceWith(tabelaDe(jogos, equipe));
+}
+
+render();
