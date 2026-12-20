@@ -406,15 +406,6 @@ body {
 .nome-competicao { animation-delay: 0.4s; }
 .botao { animation-delay: calc(var(--i, 0) * 80ms + 500ms); }
 
-/* Depois da primeira carga, trocas de competição e equipe não repetem a animação de entrada */
-body.carregado .logo-competicao,
-body.carregado .nome-competicao,
-body.carregado .botao,
-body.carregado .header-competicao > * {
-  animation: none;
-  opacity: 1;
-}
-
 /* ---------- Responsivo ---------- */
 
 @media (max-width: 720px) {

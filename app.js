@@ -217,6 +217,13 @@ function tabelaDe(jogos, equipe) {
 
 const estado = { equipe: 0, competicao: 0 };
 
+// Reinicia a animação de entrada de um elemento já existente na página
+function reanimar(el) {
+  el.style.animation = "none";
+  void el.offsetWidth;
+  el.style.animation = "";
+}
+
 function render() {
   const equipe = EQUIPES[estado.equipe];
 
@@ -267,11 +274,12 @@ function render() {
 
   document.getElementById("equipe-nome").textContent = equipe.rotulo;
 
+  // Repete a animação de entrada do cabeçalho em cada troca
+  [".competicao", "#nav-competicoes", "#nav-equipes"].forEach(sel => reanimar(document.querySelector(sel)));
+  reanimar(document.getElementById("equipe-nome").parentElement);
+
   // Recria a tabela para que as animações de entrada rodem a cada troca
   document.getElementById("tabela").replaceWith(tabelaDe(jogos, equipe));
 }
 
 render();
-
-// Ao fim das animações de entrada, marca a página como carregada para trocas futuras não repetirem o efeito
-setTimeout(() => document.body.classList.add("carregado"), 2000);
