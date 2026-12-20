@@ -32,9 +32,11 @@ Victory - Barcelona 1 x 0 Celta de Vigo
 Victory - Sevilla 0 x 1 Barcelona
 "Golaço de Ribamar na cobrança de falta, garante vitória pro Barça fora de casa!" 
 
-
 Victory - Barcelona 2 x 0 Elche
 "Com excelente atuação de Raphinha e Fermin Lopez, Barça garante dois gols e vitória em casa!"
+
+Victory - Sabadell 1 x 2 Barcelona
+"Vitinha mete um golaço na cobrança de falta e garante vitória para o Barça fora de casa!"
 
 #UEFA Champions League#
 
