@@ -20,7 +20,10 @@ const ESCUDOS = {
   "Panathinaikos": "panathinaikos.football-logos.cc.png",
   "Racing Genk": "genk.football-logos.cc.png",
   "Young Boys": "switzerland_young-boys_256x256.football-logos.cc.png",
-  "Elche": "elche.football-logos.cc.png"
+  "Elche": "elche.football-logos.cc.png",
+  "Girona": "girona.football-logos.cc.png",
+  "Juventus": "juventus.football-logos.cc.png",
+  "Colômbia": "colombia-national-team.football-logos.cc.png"
 };
 
 const EXTENSOES = ["png", "svg", "webp", "jpg"];
