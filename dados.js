@@ -60,6 +60,9 @@ Victory - Barcelona 2 x 0 Athletic Club Bilbao
 Victory - Valência 0 x 2 Barcelona
 "Jogo muito disputado no primeiro tempo, mas Femin Lopez entra pra marcar duas vezes e garantir vitória fora de casa!"
 
+Draw - Barcelona 1 x 1 Real Madrid
+"Real começa dominando o jogo com golaço de Mbape, mas Yamal marca o gol do empate mantendo Barça líder do campeonato!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
