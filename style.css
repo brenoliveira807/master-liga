@@ -80,6 +80,35 @@ body {
   white-space: nowrap;
 }
 
+/* Abas de temporada no topo */
+.abas .line {
+  flex: 1 1 0;
+  width: auto;
+}
+
+a.aba {
+  color: var(--suave);
+  text-decoration: none;
+  padding: 4px 10px;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+a.aba:hover {
+  color: #FFF;
+}
+
+a.aba.ativa {
+  color: #FFF;
+  border-bottom-color: #FFF;
+}
+
+a.aba:focus-visible {
+  outline: 2px solid #FFF;
+  outline-offset: 2px;
+}
+
 .competicao {
   display: flex;
   flex-direction: column;

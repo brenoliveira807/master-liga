@@ -20,7 +20,52 @@ const ESCUDOS = {
   "Panathinaikos": "panathinaikos.football-logos.cc.png",
   "Racing Genk": "genk.football-logos.cc.png",
   "Young Boys": "switzerland_young-boys_256x256.football-logos.cc.png",
-  "Elche": "elche.football-logos.cc.png"
+  "Elche": "elche.football-logos.cc.png",
+  "Girona": "girona.football-logos.cc.png",
+  "Juventus": "juventus.football-logos.cc.png",
+  "Colômbia": "colombia-national-team.football-logos.cc.png",
+  "Deportivo Alavés": "deportivo.football-logos.cc.png",
+  "Sabadell": "sabadell.football-logos.cc.png",
+  "Villareal": "villarreal.football-logos.cc.png",
+  "Villarreal": "villarreal.football-logos.cc.png",
+  "Osasuna": "osasuna.football-logos.cc.png",
+  "Rayo Vallecano": "rayo-vallecano.football-logos.cc.png",
+  "Athletic Club Bilbao": "athletic-club.football-logos.cc.png",
+  "Atlethic Bilbao": "athletic-club.football-logos.cc.png",
+  "Las Palmas": "las-palmas.football-logos.cc.png",
+  "Real Valladolid": "valladolid.football-logos.cc.png",
+  "Atlético de Madrid": "atletico-madrid.football-logos.cc.png",
+  "Real Sociedad": "real-sociedad.football-logos.cc.png",
+  "Real Betis": "real-betis.football-logos.cc.png",
+  "Eibar": "eibar.football-logos.cc.png",
+  "Espanyol": "espanyol.football-logos.cc.png",
+  "Leganés": "leganes.football-logos.cc.png",
+  "Valencia": "valencia.football-logos.cc.png",
+  "Valência": "valencia.football-logos.cc.png",
+  "Levante": "levante.football-logos.cc.png",
+  "Manchester City": "manchester-city.football-logos.cc.png",
+  "Sporting": "sporting-cp.football-logos.cc.png",
+  "Cercle Brugge": "cercle-brugge.football-logos.cc.png",
+  "Club Brugge": "club-brugge.football-logos.cc.png",
+  "FK Bodø/Glimt": "bodo-glimt.football-logos.cc.png",
+  "Bayern Munchen": "bayern-munchen.football-logos.cc.png",
+  "Paris Saint-Germain": "paris-saint-germain.football-logos.cc.png",
+  "Argentina": "argentina-national-team.football-logos.cc.png",
+  "Uruguai": "uruguay-national-team.football-logos.cc.png",
+  "Equador": "ecuador-national-team.football-logos.cc.png",
+  "Paraguai": "paraguay-national-team.football-logos.cc.png"
+};
+
+// Logo de cada competição -> arquivo dentro de "competicoes/"
+const LOGOS_COMPETICOES = {
+  "La Liga": "laliga-spain-logo-footylogos.svg",
+  "UEFA Champions League": "uefa-champions-league-logo-footylogos.svg",
+  "UEFA Super Cup": "uefa-super-cup-logo-footylogos.svg",
+  "SuperCopa da Espanha": "supercopa-de-espana-logo-footylogos.svg",
+  "International Champions Cup NA": "international-champions-cup-na.png",
+  "International Champions Cup Asia": "international-champions-cup-na.png",
+  "Amistosos da Seleção": "tournaments_fifa_128x128.football-logos.cc.png",
+  "Eliminatórias da Copa do Mundo": "tournaments_fifa_128x128.football-logos.cc.png"
 };
 
 const EXTENSOES = ["png", "svg", "webp", "jpg"];
@@ -86,13 +131,14 @@ function lerRegistros(texto) {
 
     const s = linha.match(reSecao);
     if (s) {
-      atual = { nome: s[1].trim(), jogos: [] };
+      atual = { nome: s[1].trim().replace(/^"|"$/g, "").trim(), jogos: [] };
       competicoes.push(atual);
       jogo = null;
       continue;
     }
 
-    const j = linha.match(reJogo);
+    // 🏆 pode estar no fim da linha do jogo (temporada 28) ou no fim da narrativa (temporada 29)
+    const j = linha.replace("🏆", "").trim().match(reJogo);
     if (j && atual) {
       jogo = {
         resultado: j[1].toLowerCase(),
@@ -101,15 +147,16 @@ function lerRegistros(texto) {
         golsVisitante: Number(j[4]),
         visitante: j[5].trim(),
         resumo: "",
-        titulo: false
+        titulo: linha.includes("🏆")
       };
       atual.jogos.push(jogo);
       continue;
     }
 
-    if (jogo && linha.startsWith('"')) {
-      jogo.titulo = linha.includes("🏆");
-      jogo.resumo = linha.replace("🏆", "").trim().replace(/^"|"$/g, "");
+    // Narrativa: primeira linha de texto depois do jogo (com ou sem aspas)
+    if (jogo && !jogo.resumo) {
+      jogo.titulo = jogo.titulo || linha.includes("🏆");
+      jogo.resumo = linha.replace("🏆", "").trim().replace(/^"|"$/g, "").trim();
     }
   }
   return competicoes;
@@ -146,7 +193,10 @@ function escudoDo(nome, classeExtra) {
 }
 
 function logoDa(competicao) {
-  const caminhos = EXTENSOES.map(e => `competicoes/${slug(competicao.nome)}.${e}`);
+  const arquivo = LOGOS_COMPETICOES[competicao.nome];
+  const caminhos = arquivo
+    ? [`competicoes/${arquivo}`]
+    : EXTENSOES.map(e => `competicoes/${slug(competicao.nome)}.${e}`);
   return imagem(caminhos, `Logo ${competicao.nome}`, () => criarElemento("span", "logo-monograma", iniciais(competicao.nome)));
 }
 
