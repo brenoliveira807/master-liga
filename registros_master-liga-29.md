@@ -55,6 +55,9 @@ Victory - Girona 1 x 3 Barcelona
 Victory - Barcelona 2 x 0 Athletic Club Bilbao
 "Igor Jesus de brilha marcando duas vezes e garantindo vitória do Barça em casa!"
 
+Victory - Valência 0 x 2 Barcelona
+"Jogo muito disputado no primeiro tempo, mas Femin Lopez entra pra marcar duas vezes e garantir vitória fora de casa!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
