@@ -60,6 +60,9 @@ Victory - Young Boys 1 x 2 Barcelona
 Victory - Barcelona 2 x 2 Juventus
 "Jogo disputado em casa, mas Fermin Lopez e Lamin Yamal garantem empate!"
 
+Victory - West Ham United 0 x 2 Barcelona
+"Com belíssima atuação de Lamine Yamal, Barça vence ultimo jogo da primeira rodada e alcança liderança do grupo!"
+
 #Amistosos da Seleção#
 
 Defeat - Brasil 0 x 1 Espanha
