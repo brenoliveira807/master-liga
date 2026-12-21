@@ -24,6 +24,14 @@ Draw - Real Madrid 0 x 0 Barcelona
 Victory - Real Madrid 1 x 5 Barcelona
 "Atuação incrível de Lamine e Kvaratskhelia, garante vitória inacreditavel do Barça com goleada! Barça campeão da Supercopa!" 🏆
 
+#Copa da Espanha#
+
+Victory - Barcelona 3 x 0 Real Sociedad
+"Excelente atuação de Igor Jesus que marca dois gols, garante vitória para o Barça na estréia da copa da Espanha!" 
+
+Victory - Real Sociedad 0 x 4 Barcelona
+"Excelente atuação de Guriassy amplia placar no agregado e Barça crava 7 a 0 no agregado se classificando pra próxima etapa da copa!" 
+
 #La Liga#
 
 Victory - Barcelona 1 x 0 Celta de Vigo
@@ -62,3 +70,6 @@ Victory - Brasil 3 x 2 Alemanha
 
 Victory - Brasil 4 x 0 Colômbia
 "Com bela atuação de Vini Jr e elenco, Brasil da goleada em casa pelo amistoso da FIFA!" 
+
+Victory - Brasil 1 x 0 Itália
+"Ribamar se destaca e marca o gol da partida em casa!" 

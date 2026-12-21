@@ -40,6 +40,14 @@ Victory - Barcelona 2 x 0 Elche
 Victory - Sabadell 1 x 2 Barcelona
 "Vitinha mete um golaço na cobrança de falta e garante vitória para o Barça fora de casa!"
 
+#Copa da Espanha#
+
+Victory - Barcelona 3 x 0 Real Sociedad
+"Excelente atuação de Igor Jesus que marca dois gols, garante vitória para o Barça na estréia da copa da Espanha!" 
+
+Victory - Real Sociedad 0 x 4 Barcelona
+"Excelente atuação de Guriassy amplia placar no agregado e Barça crava 7 a 0 no agregado se classificando pra próxima etapa da copa!" 
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
@@ -52,4 +60,7 @@ Defeat - Brasil 0 x 1 Espanha
 
 Victory - Brasil 3 x 2 Alemanha
 "Em belíssimo espetáculo no Maracanã, Alemanha abre placar mas João Pedro marca duas vezes e garante vitória de virada!"
+
+Victory - Brasil 1 x 0 Itália
+"Ribamar se destaca e marca o gol da partida em casa!" 
 `;
