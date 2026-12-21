@@ -266,7 +266,13 @@ function tabelaDe(jogos, equipe) {
 
 // ---------- Estado e renderização ----------
 
-const estado = { equipe: 0, competicao: 0 };
+// Página inicial padrão: Barcelona, La Liga (se não existir, cai para a primeira disponível)
+const PADRAO = { equipe: "Barcelona", competicao: "La Liga" };
+
+const estado = {
+  equipe: Math.max(0, EQUIPES.findIndex(e => e.rotulo === PADRAO.equipe)),
+  competicao: Math.max(0, COMPETICOES.findIndex(c => c.nome === PADRAO.competicao))
+};
 
 // Ícone pequeno de competição, usado dentro do dropdown
 function iconeCompeticao(competicao) {
