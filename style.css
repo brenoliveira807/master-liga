@@ -80,6 +80,114 @@ body {
   white-space: nowrap;
 }
 
+/* ---------- Dropdowns de equipe e competição ---------- */
+
+.seletores {
+  position: relative;
+  z-index: 30;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+}
+
+.dropdown {
+  position: relative;
+  min-width: 220px;
+  max-width: 100%;
+}
+
+.dd-botao {
+  width: 100%;
+  justify-content: flex-start;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+
+.dd-lista {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  max-height: 60vh;
+  overflow-y: auto;
+  background: #14191d;
+  border: 1px solid var(--linha);
+}
+
+.dd-lista[hidden] { display: none; }
+
+.dd-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 0;
+  background: transparent;
+  color: #FFF;
+  font-family: inherit;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.dd-item:hover,
+.dd-item:focus-visible {
+  background: rgba(255, 255, 255, 0.15);
+  outline: none;
+}
+
+.dd-item.ativo {
+  background: #FFF;
+  color: #1E1E1E;
+}
+
+.dd-item .escudo-botao {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+}
+
+.dd-item .escudo-botao img,
+.dd-item .escudo-botao .escudo-vazio {
+  width: 18px !important;
+  height: 18px !important;
+  max-width: 18px;
+  max-height: 18px;
+}
+
+.icone-comp {
+  display: inline-flex;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  align-items: center;
+  justify-content: center;
+}
+
+.icone-comp img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.icone-comp .logo-monograma {
+  color: #FFF;
+  font-size: 8px;
+  font-weight: 900;
+}
+
+@media (max-width: 720px) {
+  .dropdown { min-width: 0; flex: 1 1 140px; }
+}
+
 /* Abas de temporada no topo */
 .abas .line {
   flex: 1 1 0;
@@ -208,22 +316,22 @@ a.aba:focus-visible {
 /* Escudo dentro do botão de equipe: 16px fixos */
 .botao .escudo-botao {
   flex: none;
-  width: 16px !important;
-  height: 16px !important;
+  width: 18px !important;
+  height: 18px !important;
   padding: 0;
 }
 
 .botao .escudo-botao img {
-  width: 16px !important;
-  height: 16px !important;
-  max-width: 16px;
-  max-height: 16px;
+  width: 18px !important;
+  height: 18px !important;
+  max-width: 18px;
+  max-height: 18px;
   object-fit: contain;
 }
 
 .botao .escudo-botao .escudo-vazio {
-  width: 16px;
-  height: 16px;
+  width: 18px;
+  height: 18px;
   font-size: 6px;
 }
 
@@ -412,7 +520,7 @@ a.aba:focus-visible {
 
 .header-competicao > .temporada,
 .header-competicao > .competicao,
-.header-competicao > .navegador,
+.header-competicao > .seletores,
 .header-competicao > .temporada + * {
   opacity: 0;
   animation: surgir 0.6s ease forwards;
@@ -422,7 +530,7 @@ a.aba:focus-visible {
 .header-competicao > :nth-child(2) { animation-delay: 0.25s; }
 .header-competicao > :nth-child(3) { animation-delay: 0.4s; }
 .header-competicao > :nth-child(4) { animation-delay: 0.55s; }
-.header-competicao > :nth-child(5) { animation-delay: 0.7s; }
+.header-competicao > :nth-child(4) { animation-delay: 0.55s; }
 
 .logo-competicao,
 .nome-competicao,

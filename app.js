@@ -268,6 +268,60 @@ function tabelaDe(jogos, equipe) {
 
 const estado = { equipe: 0, competicao: 0 };
 
+// Ícone pequeno de competição, usado dentro do dropdown
+function iconeCompeticao(competicao) {
+  const w = criarElemento("span", "icone-comp");
+  w.appendChild(logoDa(competicao));
+  return w;
+}
+
+// Dropdown: botão com a opção atual + lista de opções
+function dropdown(el, opcoes, selecionado, aoEscolher) {
+  const atual = opcoes[selecionado] || opcoes[0];
+  const btn = criarElemento("button", "botao dd-botao");
+  btn.type = "button";
+  btn.setAttribute("aria-haspopup", "listbox");
+  btn.setAttribute("aria-expanded", "false");
+  if (atual.icone) btn.appendChild(atual.icone());
+  btn.appendChild(criarElemento("span", "botao-texto", atual.texto));
+
+  const lista = criarElemento("div", "dd-lista");
+  lista.setAttribute("role", "listbox");
+  lista.hidden = true;
+
+  opcoes.forEach((o, i) => {
+    const item = criarElemento("button", "dd-item" + (i === selecionado ? " ativo" : ""));
+    item.type = "button";
+    item.setAttribute("role", "option");
+    item.setAttribute("aria-selected", String(i === selecionado));
+    if (o.icone) item.appendChild(o.icone());
+    item.appendChild(criarElemento("span", "dd-item-texto", o.texto));
+    item.addEventListener("click", e => {
+      e.stopPropagation();
+      aoEscolher(i);
+    });
+    lista.appendChild(item);
+  });
+
+  btn.addEventListener("click", e => {
+    e.stopPropagation();
+    const abrir = lista.hidden;
+    fecharDropdowns();
+    lista.hidden = !abrir;
+    btn.setAttribute("aria-expanded", String(abrir));
+  });
+
+  el.replaceChildren(btn, lista);
+}
+
+function fecharDropdowns() {
+  document.querySelectorAll(".dd-lista").forEach(l => { l.hidden = true; });
+  document.querySelectorAll(".dd-botao").forEach(b => b.setAttribute("aria-expanded", "false"));
+}
+
+document.addEventListener("click", fecharDropdowns);
+document.addEventListener("keydown", e => { if (e.key === "Escape") fecharDropdowns(); });
+
 // Reinicia a animação de entrada de um elemento já existente na página
 function reanimar(el) {
   el.style.animation = "none";
@@ -301,32 +355,25 @@ function render() {
   document.getElementById("nome-competicao").textContent =
     competicao.nome + (titulos ? " 🏆" : "");
 
-  document.getElementById("nav-competicoes").replaceChildren(
-    ...disponiveis.map((i, k) => {
-      const b = botao(COMPETICOES[i].nome, i === idx, () => {
-        estado.competicao = i;
-        render();
-      });
-      b.style.setProperty("--i", k);
-      return b;
-    })
+  // Dropdowns de equipe e de competição, lado a lado acima do logo
+  dropdown(
+    document.getElementById("dd-equipe"),
+    EQUIPES.map(e => ({ texto: e.rotulo, icone: () => escudoDo(e.identificador, "escudo-botao") })),
+    estado.equipe,
+    i => { estado.equipe = i; render(); }
   );
 
-  document.getElementById("nav-equipes").replaceChildren(
-    ...EQUIPES.map((e, i) => {
-      const b = botao(e.rotulo, i === estado.equipe, () => {
-        estado.equipe = i;
-        render();
-      }, escudoDo(e.identificador, "escudo-botao"));
-      b.style.setProperty("--i", i);
-      return b;
-    })
+  dropdown(
+    document.getElementById("dd-competicao"),
+    disponiveis.map(i => ({ texto: COMPETICOES[i].nome, icone: () => iconeCompeticao(COMPETICOES[i]) })),
+    disponiveis.indexOf(idx),
+    k => { estado.competicao = disponiveis[k]; render(); }
   );
 
   document.getElementById("equipe-nome").textContent = equipe.rotulo;
 
   // Repete a animação de entrada do cabeçalho em cada troca
-  [".competicao", "#nav-competicoes", "#nav-equipes"].forEach(sel => reanimar(document.querySelector(sel)));
+  [".seletores", ".competicao"].forEach(sel => reanimar(document.querySelector(sel)));
   reanimar(document.getElementById("equipe-nome").parentElement);
 
   // Recria a tabela para que as animações de entrada rodem a cada troca
