@@ -30,7 +30,7 @@ Victory - Barcelona 3 x 0 Real Sociedad
 "Excelente atuação de Igor Jesus que marca dois gols, garante vitória para o Barça na estréia da copa da Espanha!" 
 
 Victory - Real Sociedad 0 x 4 Barcelona
-"Excelente atuação de Guriassy amplia placar no agregado e Barça crava 7 a 0 no agregado se classificando pra próxima etapa da copa!" 
+"Excelente atuação de Guirassy amplia placar no agregado e Barça crava 7 a 0 no agregado se classificando pra próxima etapa da copa!" 
 
 #La Liga#
 
@@ -56,10 +56,10 @@ Victory - Barcelona 2 x 0 Athletic Club Bilbao
 "Igor Jesus de brilha marcando duas vezes e garantindo vitória do Barça em casa!"
 
 Victory - Valência 0 x 2 Barcelona
-"Jogo muito disputado no primeiro tempo, mas Femin Lopez entra pra marcar duas vezes e garantir vitória fora de casa!"
+"Jogo muito disputado no primeiro tempo, mas Fermin Lopez entra pra marcar duas vezes e garantir vitória fora de casa!"
 
 Draw - Barcelona 1 x 1 Real Madrid
-"Real começa dominando o jogo com golaço de Mbape, mas Yamal marca o gol do empate mantendo Barça líder do campeonato!"
+"Real começa dominando o jogo com golaço de Mbappé, mas Yamal marca o gol do empate mantendo Barça líder do campeonato!"
 
 #UEFA Champions League#
 
