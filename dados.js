@@ -55,6 +55,9 @@ Victory - Barcelona 2 x 0 Deportivo Alavés
 Victory - Girona 1 x 3 Barcelona
 "Excelente atuação de menino Ribamar com direito a golaço na bola parada garante vitória pro Barça fora de casa!"
 
+Victory - Barcelona 2 x 0 Athletic Club Bilbao
+"Igor Jesus de brilha marcando duas vezes e garantindo vitória do Barça em casa!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
