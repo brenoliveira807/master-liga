@@ -74,6 +74,9 @@ Draw - Barcelona 2 x 2 Juventus
 Victory - West Ham United 0 x 2 Barcelona
 "Com belíssima atuação de Lamine Yamal, Barça vence último jogo da primeira rodada e alcança liderança do grupo!"
 
+Victory - Barcelona 1 x 0 West Ham United
+"Jogo muito disputado com o novo gigante inglês, mas Kvaratskhelia marca o gol da partida e garante vitória no jogo de volta pela champions!"
+
 #Amistosos da Seleção#
 
 Defeat - Brasil 0 x 1 Espanha
