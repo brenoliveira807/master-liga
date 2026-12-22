@@ -92,4 +92,8 @@ Victory - Brasil 4 x 0 Colômbia
 "Com bela atuação de Vini Jr e do elenco, Brasil dá goleada em casa pelo amistoso da FIFA!" 
 
 Victory - Brasil 1 x 0 Itália
-"Ribamar se destaca e marca o gol da partida em casa!" `;
+"Ribamar se destaca e marca o gol da partida em casa!" 
+
+Draw - Brasil 2 x 2 Inglaterra
+"Inglaterra domina o jogo e abre placar, mas elenco corre atrás e empata o amistoso em casa!"
+`;
