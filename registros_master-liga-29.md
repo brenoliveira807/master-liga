@@ -64,6 +64,9 @@ Draw - Barcelona 1 x 1 Real Madrid
 Victory - Espanyol 1 x 4 Barcelona
 "Primeiro tempo totalmente dominado pelo Espanyol em casa, mas Yamal e elenco protagonizam goleada no segundo tempo em virada que garante ampla liderança do Barça!"
 
+Victory - Barcelona 3 x 0 Eibar
+"Com incrível gol na cobrança da bola parada, Ribamar junto com elenco garante vitória para o Barça em casa!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
