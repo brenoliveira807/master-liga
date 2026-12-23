@@ -86,6 +86,9 @@ Victory - West Ham United 0 x 2 Barcelona
 Victory - Barcelona 1 x 0 West Ham United
 "Jogo muito disputado com o novo gigante inglês, mas Kvaratskhelia marca o gol da partida e garante vitória no jogo de volta pela champions!"
 
+Victory - Barcelona 5 x 0 Young Boys
+"Grande atuação de Lamine e elenco, garante vitória para o Barça em casa e segue líder do grupo B!"
+
 #Amistosos da Seleção#
 
 Defeat - Brasil 0 x 1 Espanha
