@@ -67,6 +67,9 @@ Victory - Espanyol 1 x 4 Barcelona
 Victory - Barcelona 3 x 0 Eibar
 "Com incrível gol na cobrança da bola parada, Ribamar junto com elenco garante vitória para o Barça em casa!"
 
+Defeat - Rayo Vallecano 3 x 1 Barcelona
+"Barça joga mal e Vallecano leva a melhor jogando em casa."
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
