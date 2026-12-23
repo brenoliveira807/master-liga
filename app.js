@@ -25,6 +25,7 @@ const ESCUDOS = {
   "Juventus": "juventus.football-logos.cc.png",
   "Colômbia": "colombia-national-team.football-logos.cc.png",
   "Inglaterra": "england-national-team.football-logos.cc.png",
+  "Portugal": "portuguese-football-federation.football-logos.cc.png",
   "Deportivo Alavés": "deportivo.football-logos.cc.png",
   "Sabadell": "sabadell.football-logos.cc.png",
   "Villareal": "villarreal.football-logos.cc.png",

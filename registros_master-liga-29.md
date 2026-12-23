@@ -94,3 +94,6 @@ Victory - Brasil 1 x 0 Itália
 
 Draw - Brasil 2 x 2 Inglaterra
 "Inglaterra domina o jogo e abre placar, mas elenco corre atrás e empata o amistoso em casa!"
+
+Victory - Brasil 5 x 0 Portugal
+"Igor Jesus crava um hat-trick em estréia pela seleção no Maracanã e elenco completa com goleada por amistoso da FIFA!"
