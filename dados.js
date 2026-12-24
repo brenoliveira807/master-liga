@@ -98,6 +98,9 @@ Victory - Barcelona 1 x 0 West Ham United
 Victory - Barcelona 5 x 0 Young Boys
 "Grande atuação de Lamine e elenco, garante vitória para o Barça em casa e segue líder do grupo B!"
 
+Draw - Juventus 0 x 0 Barcelona
+"Com destaque para atuação de nova promessa, Marinho e elenco garantem empate fora de casa. Barça fecha a fase de grupos líder do grupo B!"
+
 #Amistosos da Seleção#
 
 Defeat - Brasil 0 x 1 Espanha
