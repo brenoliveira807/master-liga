@@ -21,6 +21,7 @@ const ESCUDOS = {
   "Racing Genk": "genk.football-logos.cc.png",
   "Young Boys": "switzerland_young-boys_256x256.football-logos.cc.png",
   "Al-Jazira": "uae_al-jazira_128x128.football-logos.cc.png",
+  "Corinthians": "brazil_corinthians_128x128.football-logos.cc.png",
   "Elche": "elche.football-logos.cc.png",
   "Girona": "girona.football-logos.cc.png",
   "Juventus": "juventus.football-logos.cc.png",

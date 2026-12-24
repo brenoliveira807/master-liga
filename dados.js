@@ -109,6 +109,9 @@ Draw - Juventus 0 x 0 Barcelona
 Victory - Barcelona 4 x 2 Al-Jazira
 "Al-Jazira corre atrás no placar, mas Yamal e elenco com grande atuação garantem vitória e Barça avança no Intercontinental!"
 
+Victory - Barcelona 3 x 1 Corinthians
+"Em final emocionante, Corinthians abre placar mas Lamine e elenco viram com goleada e vencem o Intercontinental da FIFA!" 🏆
+
 #Amistosos da Seleção#
 
 Defeat - Brasil 0 x 1 Espanha
