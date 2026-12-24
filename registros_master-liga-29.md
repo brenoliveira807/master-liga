@@ -102,6 +102,11 @@ Victory - Barcelona 5 x 0 Young Boys
 Draw - Juventus 0 x 0 Barcelona
 "Com destaque para atuação de nova promessa, Marinho e elenco garantem empate fora de casa. Barça fecha a fase de grupos líder do grupo B!"
 
+#Copa Intercontinental FIFA#
+
+Victory - Barcelona 4 x 2 Al-Jazira
+"Al-Jazira corre atrás no placar, mas Yamal e elenco com grande atuação garantem vitória e Barça avança no Intercontinental!"
+
 #Amistosos da Seleção#
 
 Defeat - Brasil 0 x 1 Espanha
