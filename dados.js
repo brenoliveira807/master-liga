@@ -81,6 +81,9 @@ Victory - Real Betis 1 x 5 Barcelona
 Victory - Barcelona 1 x 0 Atlético de Madrid
 "Bela atuação de Lamine garante gol da vitória pro Barça em casa que segue líder!"
 
+Victory - Real Sociedad 0 x 2 Barcelona
+"Excelente atuação de Ribamar garante vitória para o Barça fora de casa!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
