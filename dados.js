@@ -72,6 +72,9 @@ Victory - Barcelona 3 x 0 Eibar
 Defeat - Rayo Vallecano 3 x 1 Barcelona
 "Barça joga mal e Vallecano leva a melhor jogando em casa."
 
+Victory - Barcelona 1 x 0 Osasuna
+"Em jogo muito disputado em casa, Adeyemi entra no segundo tempo pra marcar o gol da vitória!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
