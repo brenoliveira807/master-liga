@@ -75,6 +75,9 @@ Defeat - Rayo Vallecano 3 x 1 Barcelona
 Victory - Barcelona 1 x 0 Osasuna
 "Em jogo muito disputado em casa, Adeyemi entra no segundo tempo pra marcar o gol da vitória!"
 
+Victory - Real Betis 1 x 5 Barcelona
+"Grande atuação de Lamine e Ribamar garante um verdadeiro show na casa do Betis. Barça vence de goleada e segue líder!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
