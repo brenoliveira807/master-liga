@@ -85,6 +85,9 @@ Victory - Real Sociedad 0 x 2 Barcelona
 Draw - Barcelona 0 x 0 Mallorca
 "Apesar de muitas chances de marcar, goleiro do Mallorca fecha o gol e fica tudo igual no Camp Nou!"
 
+Victory - Deportivo de La Coruña 0 x 6 Barcelona
+"Não sobrou nada, Barça enterra o Deportivo em casa com goleada, grande atuação de Adeyemi e gol de estréia de Luiz Fernando!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
