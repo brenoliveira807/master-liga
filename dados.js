@@ -84,6 +84,9 @@ Victory - Barcelona 1 x 0 Atlético de Madrid
 Victory - Real Sociedad 0 x 2 Barcelona
 "Excelente atuação de Ribamar garante vitória para o Barça fora de casa!"
 
+Draw - Barcelona 0 x 0 Mallorca
+"Apesar de muitas chances de marcar, goleiro do Mallorca fecha o gol e fica tudo igual no Camp Nou!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona

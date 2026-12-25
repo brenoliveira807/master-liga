@@ -33,6 +33,7 @@ const ESCUDOS = {
   "Villareal": "villarreal.football-logos.cc.png",
   "Villarreal": "villarreal.football-logos.cc.png",
   "Osasuna": "osasuna.football-logos.cc.png",
+  "Mallorca": "mallorca.football-logos.cc.png",
   "Rayo Vallecano": "rayo-vallecano.football-logos.cc.png",
   "Athletic Club Bilbao": "athletic-club.football-logos.cc.png",
   "Atlethic Bilbao": "athletic-club.football-logos.cc.png",
