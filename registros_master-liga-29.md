@@ -88,6 +88,9 @@ Draw - Barcelona 0 x 0 Mallorca
 Victory - Deportivo de La Coruña 0 x 6 Barcelona
 "Não sobrou nada, Barça enterra o Deportivo fora de casa com goleada, grande atuação de Adeyemi e gol de estréia de Luiz Fernando!"
 
+Defeat - Villarreal 2 x 0 Barcelona
+"Barça joga mal e toma uma surra do Villarreal fora de casa!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
