@@ -38,6 +38,9 @@ Victory - Barcelona 3 x 0 Osasuna
 Draw - Osasuna 2 x 2 Barcelona
 "Osasuna corre atrás do placar, mas Lamine e elenco empatam e Barça vence no agregado avançando na Copa da Espanha!"
 
+Victory - Barcelona 4 x 2 Levante
+"Adeyemi e elenco ampliam vantagem no jogo de ida pela Copa da Espanha!"
+
 #La Liga#
 
 Victory - Barcelona 1 x 0 Celta de Vigo
