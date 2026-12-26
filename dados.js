@@ -117,6 +117,9 @@ Victory - Deportivo Alavés 0 x 3 Barcelona
 Victory - Barcelona 3 x 0 Girona
 "Grande atuação de Adeyemi e elenco garante vitória pro Barça em casa e diminui vantagem do Real na tabela!"
 
+Victory - Athletic Club Bilbao 0 x 1 Barcelona
+"Em partida muito disputada, Renê centro-avante que vem se destacando faz o gol da vitória fora de casa!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
