@@ -152,6 +152,9 @@ Victory - Barcelona 5 x 0 Young Boys
 Draw - Juventus 0 x 0 Barcelona
 "Com destaque para atuação de nova promessa, Marinho e elenco garantem empate fora de casa. Barça fecha a fase de grupos líder do grupo B!"
 
+Draw - Borussia Dortmund 1 x 1 Barcelona
+"Ribamar faz lindo gol na cobrança de falta, mas Borussia empata no segundo tempo depois de falha bizarra de Rafael Luiz!"
+
 #Copa Intercontinental FIFA#
 
 Victory - Barcelona 4 x 2 Al-Jazira
