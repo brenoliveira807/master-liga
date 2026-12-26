@@ -43,6 +43,9 @@ Draw - Osasuna 2 x 2 Barcelona
 Victory - Barcelona 4 x 2 Levante
 "Adeyemi e elenco ampliam vantagem no jogo de ida pela Copa da Espanha!"
 
+Victory - Barcelona 4 x 0 Levante
+"Com golaço insano e grande atuação de Renê, Barça avança na Copa da Espanha!"
+
 #La Liga#
 
 Victory - Barcelona 1 x 0 Celta de Vigo
