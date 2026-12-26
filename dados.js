@@ -105,6 +105,9 @@ Draw - Celta de Vigo 0 x 0 Barcelona
 Defeat - Barcelona 1 x 2 Sevilla
 "Apesar da maior posse de bola, Barcelona perde em casa!"
 
+Draw - Elche 2 x 2 Barcelona
+"Elche abre vantagem logo no começo do jogo, mas Renê e Mateo Ortiz garantem os gols do empate!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
