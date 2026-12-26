@@ -118,6 +118,9 @@ Victory - Barcelona 3 x 0 Girona
 Victory - Athletic Club Bilbao 0 x 1 Barcelona
 "Em partida muito disputada, Renê centro-avante que vem se destacando faz o gol da vitória fora de casa!"
 
+Victory - Barcelona 3 x 0 Valencia
+"Lamine e elenco protagonizam show de bola e garantem vitória em casa alcançando novamente a liderança da tabela!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
