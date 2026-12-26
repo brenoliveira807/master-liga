@@ -114,6 +114,9 @@ Victory - Barcelona 3 x 1 Sabadell
 Victory - Deportivo Alavés 0 x 3 Barcelona
 "Com excelente atuação de Fermin Lopez, Barça vence fora de casa e está de volta na briga pela liderança!"
 
+Victory - Barcelona 3 x 0 Girona
+"Grande atuação de Adeyemi e elenco garante vitória pro Barça em casa e diminui vantagem do Real na tabela!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
