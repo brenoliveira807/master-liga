@@ -37,6 +37,9 @@ Victory - Real Sociedad 0 x 4 Barcelona
 Victory - Barcelona 3 x 0 Osasuna
 "Barça quebra o jejum de gols com dois gols de Adeyemi e abre ampla vantagem no jogo de ida da Copa da Espanha!"
 
+Draw - Osasuna 2 x 2 Barcelona
+"Osasuna corre atrás do placar, mas Lamine e elenco empatam e Barça vence no agregado avançando na Copa da Espanha!"
+
 #La Liga#
 
 Victory - Barcelona 1 x 0 Celta de Vigo
