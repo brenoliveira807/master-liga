@@ -129,6 +129,9 @@ Victory - Athletic Club Bilbao 0 x 1 Barcelona
 Victory - Barcelona 3 x 0 Valencia
 "Lamine e elenco protagonizam show de bola e garantem vitória em casa alcançando novamente a liderança da tabela!"
 
+Draw - Real Madrid 1 x 1 Barcelona
+"Barça abre placar no Bernabéu, mas Mbappé garante gol do empate. Tudo igual no clássico, tudo igual na tabela!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
