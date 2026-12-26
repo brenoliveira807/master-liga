@@ -111,6 +111,9 @@ Draw - Elche 2 x 2 Barcelona
 Victory - Barcelona 3 x 1 Sabadell
 "Com grande atuação de Lamine e elenco, Barça quebra o jejum no campeonato espanhol e vence em casa!"
 
+Victory - Deportivo Alavés 0 x 3 Barcelona
+"Com excelente atuação de Fermin Lopez, Barça vence fora de casa e está de volta na briga pela liderança!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
