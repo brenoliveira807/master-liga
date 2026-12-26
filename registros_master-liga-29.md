@@ -106,6 +106,9 @@ Defeat - Barcelona 1 x 2 Sevilla
 Draw - Elche 2 x 2 Barcelona
 "Elche abre vantagem logo no começo do jogo, mas Renê e Mateo Ortiz garantem os gols do empate!"
 
+Victory - Barcelona 3 x 1 Sabadell
+"Com grande atuação de Lamine e elenco, Barça quebra o jejum no campeonato espanhol e vence em casa!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
