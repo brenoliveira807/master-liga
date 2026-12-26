@@ -32,7 +32,7 @@ Victory - Barcelona 3 x 0 Real Sociedad
 Victory - Real Sociedad 0 x 4 Barcelona
 "Excelente atuação de Guirassy amplia placar no agregado e Barça crava 7 a 0 no agregado se classificando pra próxima etapa da copa!" 
 
-Victory - Osasuna 0 x 3 Barcelona
+Victory - Barcelona 3 x 0 Osasuna
 "Barça quebra o jejum de gols com dois gols de Adeyemi e abre ampla vantagem no jogo de ida da Copa da Espanha!"
 
 #La Liga#
