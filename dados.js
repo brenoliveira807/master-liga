@@ -132,6 +132,9 @@ Victory - Barcelona 3 x 0 Valencia
 Draw - Real Madrid 1 x 1 Barcelona
 "Barça abre placar no Bernabéu, mas Mbappé garante gol do empate. Tudo igual no clássico, tudo igual na tabela!"
 
+Victory - Barcelona 2 x 1 Espanyol
+"Espanyol abre placar, mas assistência absurda de Renê para Lamine e gol de Kvaratskhelia no final do segundo tempo garantem vitória em casa!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
