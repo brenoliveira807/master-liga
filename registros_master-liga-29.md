@@ -100,6 +100,9 @@ Defeat - Villarreal 2 x 0 Barcelona
 Draw - Celta de Vigo 0 x 0 Barcelona
 "Em jogo extremamente travado, Barça não consegue marcar fora de casa e fica tudo igual!"
 
+Defeat - Barcelona 1 x 2 Sevilla
+"Apesar da maior posse de bola, Barcelona perde em casa!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
