@@ -93,6 +93,9 @@ Victory - Deportivo de La Coruña 0 x 6 Barcelona
 Defeat - Villarreal 2 x 0 Barcelona
 "Barça joga mal e toma uma surra do Villarreal fora de casa perdendo a liderança do campeonato!"
 
+Draw - Celta de Vigo 0 x 0 Barcelona
+"Em jogo extremamente travado, Barça não consegue marcar fora de casa e fica tudo igual!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
