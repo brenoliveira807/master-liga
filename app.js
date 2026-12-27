@@ -13,6 +13,7 @@ const ESCUDOS = {
   "Real Madrid": "real-madrid.football-logos.cc.png",
   "Sevilla": "sevilla.football-logos.cc.png",
   "Celta de Vigo": "celta.football-logos.cc.png",
+  "West Ham United": "west-ham-united.football-logos.cc.png",
   "Internacionale": "inter.football-logos.cc.png",
   "Brasil": "brazil-national-team.football-logos.cc.png",
   "Espanha": "spain-national-team.football-logos.cc.png",
