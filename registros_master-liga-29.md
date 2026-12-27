@@ -136,6 +136,9 @@ Victory - Barcelona 2 x 1 Espanyol
 Draw - Eibar 1 x 1 Barcelona
 "Raphinha abre placar e apesar da maior posse de bola, Barça empata com Eibar fora de casa perdendo a liderança do campeonato!"
 
+Victory - Barcelona 3 x 1 Rayo Vallecano
+"Vallecano abre placar e domina primeiro tempo, mas revide vem no segundo tempo com Yamal e elenco virando de goleada no Camp Nou!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
