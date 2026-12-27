@@ -133,6 +133,9 @@ Draw - Real Madrid 1 x 1 Barcelona
 Victory - Barcelona 2 x 1 Espanyol
 "Espanyol abre placar, mas assistência absurda de Renê para Lamine e gol de Kvaratskhelia no final do segundo tempo garantem vitória em casa!"
 
+Draw - Eibar 1 x 1 Barcelona
+"Raphinha abre placar e apesar da maior posse de bola, Barça empata com Eibar fora de casa perdendo a liderança do campeonato!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
