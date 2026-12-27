@@ -162,6 +162,9 @@ Draw - Juventus 0 x 0 Barcelona
 Draw - Borussia Dortmund 1 x 1 Barcelona
 "Ribamar faz lindo gol na cobrança de falta, mas Borussia empata no segundo tempo depois de falha bizarra de Rafael Luiz!"
 
+Victory - Barcelona 3 x 0 Borussia Dortmund
+"Lamine abre placar e elenco crava mais dois no final do segundo tempo, vitória em casa classifica o Barça para as quartas de final!"
+
 #Copa Intercontinental FIFA#
 
 Victory - Barcelona 4 x 2 Al-Jazira
