@@ -176,6 +176,9 @@ Draw - Borussia Dortmund 1 x 1 Barcelona
 Victory - Barcelona 3 x 0 Borussia Dortmund
 "Lamine abre placar e elenco crava mais dois no final do segundo tempo, vitória em casa classifica o Barça para as quartas de final!"
 
+Defeat - Barcelona 1 x 2 Manchester City
+"City domina a partida de ida das quartas e Barça sai perdendo em casa!"
+
 #Copa Intercontinental FIFA#
 
 Victory - Barcelona 4 x 2 Al-Jazira
