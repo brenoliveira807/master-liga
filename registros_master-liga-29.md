@@ -44,6 +44,9 @@ Victory - Barcelona 4 x 2 Levante
 Victory - Levante 0 x 4 Barcelona
 "Com golaço insano e grande atuação de Renê, Barça avança na Copa da Espanha!"
 
+Victory - Barcelona 1 x 0 Atlético de Madrid
+"Joan Garcia fecha o gol no Camp Nou e garante vitória sem sofrer gols na semi da Copa da Espanha!"
+
 #La Liga#
 
 Victory - Barcelona 1 x 0 Celta de Vigo
