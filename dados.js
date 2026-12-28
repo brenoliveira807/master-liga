@@ -150,6 +150,9 @@ Victory - Barcelona 3 x 1 Rayo Vallecano
 Draw - Osasuna 0 x 0 Barcelona
 "Tudo igual, apesar de algumas chances criadas e boa atuação de Vitinha, Barça não marca e segue em segundo na tabela!"
 
+Victory - Barcelona 4 x 1 Real Betis
+"Com dois gols de Renê, Barça goleia em casa e segue na cola do líder na tabela!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
