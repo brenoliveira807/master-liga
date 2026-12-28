@@ -29,6 +29,8 @@ const ESCUDOS = {
   "Colômbia": "colombia-national-team.football-logos.cc.png",
   "Inglaterra": "england-national-team.football-logos.cc.png",
   "Portugal": "portuguese-football-federation.football-logos.cc.png",
+  "Costa do Marfim": "cote-d-ivoire-national-team.football-logos.cc.png",
+  "Holanda": "dutch-national-team.football-logos.cc.png",
   "Deportivo Alavés": "deportivo.football-logos.cc.png",
   "Deportivo de La Coruña": "deportivo-la-coruna.football-logos.cc.png",
   "Sabadell": "sabadell.football-logos.cc.png",

@@ -201,3 +201,9 @@ Draw - Brasil 2 x 2 Inglaterra
 
 Victory - Brasil 5 x 0 Portugal
 "Igor Jesus crava um hat-trick em estréia pela seleção no Maracanã e elenco completa com goleada por amistoso da FIFA!"
+
+Draw - Brasil 0 x 0 Costa do Marfim
+"Tudo igual, apesar de algumas chances Brasil não marca e acaba em empate em casa!"
+
+Defeat - Brasil 0 x 1 Holanda
+"Em jogo muito disputado, Holanda marca no final do segundo tempo e garante vitória no amistoso!"
