@@ -246,6 +246,22 @@ a.aba:focus-visible {
   object-fit: contain;
 }
 
+/* Logo em vídeo: preenche a bolinha inteira */
+.logo-competicao.com-video {
+  padding: 0;
+  overflow: hidden;
+  background: #000;
+}
+
+.logo-competicao video,
+.icone-comp video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
 .logo-monograma {
   color: #14191d;
   font-size: 24px;

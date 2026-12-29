@@ -1,0 +1,12 @@
+# Registros - Master Liga 30
+
+#Copa do Mundo FIFA#
+
+Victory - Austrália 1 x 2 Brasil
+"Austrália abre placar no jogo de estréia, mas Igor Thiago marca o gol do desempate!"
+
+Victory - Brasil 2 x 1 Escócia
+"Excelente atuação de Riquelme que marca duas vezes, garante vitória e liderança do grupo!"
+
+Draw - Inglaterra 2 x 2 Brasil
+"Brasil pressiona abre vantagem, mas Cole Palmer faz um golaço de empate. Ainda assim, Brasil é classificado para as eliminatórias!"

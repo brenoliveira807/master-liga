@@ -1,7 +1,8 @@
 // ---------- Configuração ----------
 
 // Os dois controladores de equipe. "identificador" é o nome que aparece nos registros.
-const EQUIPES = [
+// Uma temporada pode definir EQUIPES_TEMPORADA no próprio dados-XX.js (ex.: 2030 só tem a Seleção).
+const EQUIPES = (typeof EQUIPES_TEMPORADA !== "undefined") ? EQUIPES_TEMPORADA : [
   { rotulo: "Barcelona", identificador: "Barcelona" },
   { rotulo: "Seleção Brasileira", identificador: "Brasil" }
 ];
@@ -33,6 +34,8 @@ const ESCUDOS = {
   "Holanda": "dutch-national-team.football-logos.cc.png",
   "Suíça": "switzerland-national-team.football-logos.cc.png",
   "França": "france-national-team.football-logos.cc.png",
+  "Austrália": "australia-national-team.football-logos.cc.png",
+  "Escócia": "scotland-national-team.football-logos.cc.png",
   "Deportivo Alavés": "deportivo.football-logos.cc.png",
   "Deportivo de La Coruña": "deportivo-la-coruna.football-logos.cc.png",
   "Sabadell": "sabadell.football-logos.cc.png",
@@ -75,6 +78,7 @@ const LOGOS_COMPETICOES = {
   "SuperCopa da Espanha": "supercopa-de-espana-logo-footylogos.svg",
   "Copa da Espanha": "spain_copa-del-rey_128x128.football-logos.cc.png",
   "Copa Intercontinental FIFA": "tournaments_fifa-intercontinental-cup_128x128.football-logos.cc.png",
+  "Copa do Mundo FIFA": "fifa-animated-logo.mp4",
   "International Champions Cup NA": "international-champions-cup-na.png",
   "International Champions Cup Asia": "international-champions-cup-na.png",
   "Amistosos da FIFA": "tournaments_fifa_128x128.football-logos.cc.png",
@@ -211,6 +215,23 @@ function logoDa(competicao) {
   const caminhos = arquivo
     ? [`competicoes/${arquivo}`]
     : EXTENSOES.map(e => `competicoes/${slug(competicao.nome)}.${e}`);
+  // Logo em vídeo (.mp4/.webm): toca sozinho, em loop, sem controles
+  if (arquivo && /\.(mp4|webm)$/i.test(arquivo)) {
+    const v = document.createElement("video");
+    v.className = "logo-video";
+    v.src = caminhos[0];
+    v.autoplay = true;
+    v.loop = true;
+    v.muted = true;
+    v.defaultMuted = true;
+    v.playsInline = true;
+    v.controls = false;
+    v.disablePictureInPicture = true;
+    v.setAttribute("aria-label", `Logo ${competicao.nome}`);
+    v.setAttribute("tabindex", "-1");
+    v.addEventListener("canplay", () => { const p = v.play(); if (p && p.catch) p.catch(() => {}); });
+    return v;
+  }
   return imagem(caminhos, `Logo ${competicao.nome}`, () => criarElemento("span", "logo-monograma", iniciais(competicao.nome)));
 }
 
@@ -370,7 +391,10 @@ function render() {
   container.style.setProperty("--cor-borda", tema.borda);
   container.style.setProperty("--cor-fundo", tema.fundo);
 
-  document.getElementById("logo").replaceChildren(logoDa(competicao));
+  const logoEl = logoDa(competicao);
+  const logoBox = document.getElementById("logo");
+  logoBox.classList.toggle("com-video", logoEl.tagName === "VIDEO");
+  logoBox.replaceChildren(logoEl);
   document.getElementById("nome-competicao").textContent =
     competicao.nome + (titulos ? " 🏆" : "");
 
