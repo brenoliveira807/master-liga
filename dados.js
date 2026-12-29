@@ -208,6 +208,11 @@ Victory - Barcelona 4 x 2 Al-Jazira
 Victory - Barcelona 3 x 1 Corinthians
 "Em final emocionante, Corinthians abre placar mas Lamine e elenco viram com goleada e vencem o Intercontinental da FIFA!" 🏆
 
+#Amistosos da FIFA#
+
+Victory - Barcelona 4 x 2 World Selection
+"Em desafio da seleção do mundo da FIFA, Barça controla o jogo e Lamine faz dois gols ampliando placar e garantindo vitória!"
+
 #Amistosos da Seleção#
 
 Defeat - Brasil 0 x 1 Espanha

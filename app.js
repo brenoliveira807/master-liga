@@ -77,6 +77,7 @@ const LOGOS_COMPETICOES = {
   "Copa Intercontinental FIFA": "tournaments_fifa-intercontinental-cup_128x128.football-logos.cc.png",
   "International Champions Cup NA": "international-champions-cup-na.png",
   "International Champions Cup Asia": "international-champions-cup-na.png",
+  "Amistosos da FIFA": "tournaments_fifa_128x128.football-logos.cc.png",
   "Amistosos da Seleção": "tournaments_fifa_128x128.football-logos.cc.png",
   "Eliminatórias da Copa do Mundo": "tournaments_fifa_128x128.football-logos.cc.png"
 };
