@@ -52,6 +52,9 @@ Victory - Barcelona 1 x 0 Atlético de Madrid
 Victory - Atlético de Madrid 0 x 4 Barcelona
 "Hat-trick insano de Renê termina em goleada e leva Barça à final da Copa da Espanha!"
 
+Defeat - Barcelona 1 x 3 Real Madrid
+"Real domina o jogo, Barça reage no segundo tempo mas não alcança e perde o título da Copa da Espanha!"
+
 #La Liga#
 
 Victory - Barcelona 1 x 0 Celta de Vigo
@@ -153,6 +156,18 @@ Draw - Osasuna 0 x 0 Barcelona
 Victory - Barcelona 4 x 1 Real Betis
 "Com dois gols de Renê, Barça goleia em casa e segue na cola do líder na tabela!"
 
+Victory - Atlético de Madrid 1 x 5 Barcelona
+"Com belíssimas atuações de Renê e João Neves, Barça vence fora de casa com goleada!"
+
+Victory - Barcelona 1 x 0 Real Sociedad
+"Com gol de Lamine Yamal, Barça vence em casa e segue na cola do líder!"
+
+Victory - Mallorca 1 x 3 Barcelona
+"Com excelente atuação, Lamine marca duas vezes e garante vitória fora de casa!"
+
+Draw - Barcelona 1 x 1 Deportivo de La Coruña
+"Em jogo muito disputado, Deportivo abre placar mas Lamine vem no segundo tempo pra empatar!"
+
 #UEFA Champions League#
 
 Victory - Young Boys 1 x 2 Barcelona
@@ -181,6 +196,9 @@ Victory - Barcelona 3 x 0 Borussia Dortmund
 
 Defeat - Barcelona 1 x 2 Manchester City
 "City domina a partida de ida das quartas e Barça sai perdendo em casa!"
+
+Draw - Manchester City 1 x 1 Barcelona
+"Apesar da maior posse de bola e maiores chances de marcar, Barça não alcança o agregado e é eliminado da Champions!"
 
 #Copa Intercontinental FIFA#
 
@@ -215,4 +233,10 @@ Draw - Brasil 0 x 0 Costa do Marfim
 
 Defeat - Brasil 0 x 1 Holanda
 "Em jogo muito disputado, Holanda marca no final do segundo tempo e garante vitória no amistoso!"
+
+Defeat - Brasil 0 x 1 Suíça
+"Em péssima atuação, Brasil perde amistoso em casa!"
+
+Defeat - Brasil 2 x 3 França
+"Brasil abre placar no amistoso, mas gol contra de Militão e gols da França viram o placar!"
 `;
