@@ -13,6 +13,9 @@ const REGISTROS_MD = `
 Victory - Barcelona 2 x 0 Real Madrid
 "Com bela atuação de Lamine e Bellingham como meia atacante, Barça domina o jogo de ida e sai na frente na competição pela SuperCopa!"
 
+Draw - Real Madrid 4 x 4 Barcelona
+"Em noite de gols no Bernabéu, jogo de volta termina em empate e vitória pro Barça no agregado, campeão da SuperCopa!" 🏆
+
 #Copa do Mundo FIFA#
 
 Victory - Austrália 1 x 2 Brasil
