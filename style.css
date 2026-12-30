@@ -425,6 +425,7 @@ a.aba:focus-visible {
 .indicator-victory { background: var(--vitoria); }
 .indicator-draw { background: var(--empate); }
 .indicator-defeat { background: var(--derrota); }
+.indicator-final { background: #FFD700; }
 
 .row {
   display: flex;

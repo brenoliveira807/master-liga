@@ -90,7 +90,8 @@ const LOGOS_COMPETICOES = {
 };
 
 const EXTENSOES = ["png", "svg", "webp", "jpg"];
-const ROTULOS = { victory: "Vitória", draw: "Empate", defeat: "Derrota" };
+// "final" é um jogo sem a nossa equipe (ex.: final da Copa do Mundo vista de fora): aparece em qualquer filtro.
+const ROTULOS = { victory: "Vitória", draw: "Empate", defeat: "Derrota", final: "Final" };
 
 // Cores de cada competição (borda do logo e fundo inferior), no estilo das páginas de referência
 const PALETAS = [
@@ -144,7 +145,7 @@ function lerRegistros(texto) {
   let atual = null;
   let jogo = null;
   const reSecao = /^#([^#].*)#\s*$/;
-  const reJogo = /^(Victory|Draw|Defeat)\s*-\s*(.+?)\s+(\d+)\s*x\s*(\d+)\s+(.+?)\s*$/i;
+  const reJogo = /^(Victory|Draw|Defeat|Final)\s*-\s*(.+?)\s+(\d+)\s*x\s*(\d+)\s+(.+?)\s*$/i;
 
   for (const bruta of texto.split(/\r?\n/)) {
     const linha = bruta.trim();
@@ -188,6 +189,7 @@ const COMPETICOES = lerRegistros(REGISTROS_MD);
 // ---------- Filtros ----------
 
 function pertence(jogo, equipe) {
+  if (jogo.resultado === "final") return true;
   return jogo.mandante.includes(equipe.identificador) || jogo.visitante.includes(equipe.identificador);
 }
 

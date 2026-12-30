@@ -22,3 +22,6 @@ Defeat - Brasil 2 x 3 Argentina
 
 Victory - Estados Unidos 0 x 3 Brasil
 "Apesar de muitas chances do adversário, Igor Thiago marca duas vezes e Brasil vence a disputa pelo terceiro lugar da Copa do Mundo FIFA!"
+
+Final - Argentina 2 x 1 Espanha
+"Em disputa pela final do mundial, Argentina vence Espanha e é campeã do mundo."
