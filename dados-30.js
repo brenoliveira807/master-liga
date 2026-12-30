@@ -23,4 +23,7 @@ Victory - Brasil 4 x 2 Canadá
 
 Victory - México 3 x 4 Brasil
 "Apesar da expulsão de Magalhães no primeiro tempo, Brasil abre ampla vantagem com hat-trick de Igor Thiago. México busca o empate, mas vitória para o Brasil que está na semifinal!"
+
+Defeat - Brasil 2 x 3 Argentina
+"Em partida emocionante e muito disputada até a prorrogação, Argentina leva a melhor nos últimos minutos e Brasil está eliminado!"
 `;
