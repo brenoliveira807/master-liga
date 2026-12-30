@@ -19,3 +19,6 @@ Victory - México 3 x 4 Brasil
 
 Defeat - Brasil 2 x 3 Argentina
 "Em partida emocionante e muito disputada até a prorrogação, Argentina leva a melhor nos últimos minutos e Brasil está eliminado!"
+
+Victory - Estados Unidos 0 x 3 Brasil
+"Apesar de muitas chances do adversário, Igor Thiago marca duas vezes e Brasil vence a disputa pelo terceiro lugar da Copa do Mundo FIFA!"
