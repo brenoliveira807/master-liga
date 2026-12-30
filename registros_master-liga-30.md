@@ -10,3 +10,6 @@ Victory - Brasil 2 x 1 Escócia
 
 Draw - Inglaterra 2 x 2 Brasil
 "Brasil pressiona abre vantagem, mas Cole Palmer faz um golaço de empate. Ainda assim, Brasil é classificado para as eliminatórias!"
+
+Victory - Brasil 4 x 2 Canadá
+"Renê marca um quase hat-trick e vira estrela da partida classificando o Brasil para as quartas de final!"
