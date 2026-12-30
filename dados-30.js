@@ -1,11 +1,17 @@
 // Registros da Master Liga - Temporada 2030 (registros_master-liga-30.md)
-// Nesta temporada só a Seleção Brasileira é treinada.
+// Equipes treinadas nesta temporada: Barcelona e Seleção Brasileira.
 const EQUIPES_TEMPORADA = [
+  { rotulo: "Barcelona", identificador: "Barcelona" },
   { rotulo: "Seleção Brasileira", identificador: "Brasil" }
 ];
 
 const REGISTROS_MD = `
 # Registros - Master Liga 30
+
+#SuperCopa da Espanha#
+
+Victory - Barcelona 2 x 0 Real Madrid
+"Com bela atuação de Lamine e Bellingham como meia atacante, Barça domina o jogo de ida e sai na frente na competição pela SuperCopa!"
 
 #Copa do Mundo FIFA#
 

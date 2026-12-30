@@ -194,7 +194,9 @@ function pertence(jogo, equipe) {
 }
 
 function jogosDaEquipe(competicao, equipe) {
-  return competicao.jogos.filter(j => pertence(j, equipe));
+  const filtrados = competicao.jogos.filter(j => pertence(j, equipe));
+  // Jogos "Final" (sem a nossa equipe) só aparecem se a equipe jogou algo nessa competição
+  return filtrados.some(j => j.resultado !== "final") ? filtrados : [];
 }
 
 function temaDa(competicao, idx) {

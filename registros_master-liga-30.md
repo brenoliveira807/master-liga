@@ -1,5 +1,10 @@
 # Registros - Master Liga 30
 
+#SuperCopa da Espanha#
+
+Victory - Barcelona 2 x 0 Real Madrid
+"Com bela atuação de Lamine e Bellingham como meia atacante, Barça domina o jogo de ida e sai na frente na competição pela SuperCopa!"
+
 #Copa do Mundo FIFA#
 
 Victory - Austrália 1 x 2 Brasil
