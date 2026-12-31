@@ -8,6 +8,11 @@ Victory - Barcelona 2 x 0 Real Madrid
 Draw - Real Madrid 4 x 4 Barcelona
 "Em noite de gols no Bernabéu, jogo de volta termina em empate e vitória pro Barça no agregado, campeão da SuperCopa!" 🏆
 
+#Campeonato Mineiro#
+
+Victory - North 3 x 2 Uberlândia
+"Vitória na estréia!"
+
 #Copa do Mundo FIFA#
 
 Victory - Austrália 1 x 2 Brasil

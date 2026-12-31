@@ -1,8 +1,9 @@
 // Registros da Master Liga - Temporada 2030 (registros_master-liga-30.md)
-// Equipes treinadas nesta temporada: Barcelona e Seleção Brasileira.
+// Equipes treinadas nesta temporada: Barcelona, Seleção Brasileira e North Esporte Clube.
 const EQUIPES_TEMPORADA = [
   { rotulo: "Barcelona", identificador: "Barcelona" },
-  { rotulo: "Seleção Brasileira", identificador: "Brasil" }
+  { rotulo: "Seleção Brasileira", identificador: "Brasil" },
+  { rotulo: "North Esporte Clube", identificador: "North" }
 ];
 
 const REGISTROS_MD = `
@@ -15,6 +16,11 @@ Victory - Barcelona 2 x 0 Real Madrid
 
 Draw - Real Madrid 4 x 4 Barcelona
 "Em noite de gols no Bernabéu, jogo de volta termina em empate e vitória pro Barça no agregado, campeão da SuperCopa!" 🏆
+
+#Campeonato Mineiro#
+
+Victory - North 3 x 2 Uberlândia
+"Vitória na estréia!"
 
 #Copa do Mundo FIFA#
 
