@@ -26,6 +26,18 @@ Victory - North 1 x 0 Cruzeiro
 "Breno Oliveira exalta Ribamar após vitória sobre o Cruzeiro, divide o mérito com o elenco e garante que o grupo está unido!"
 Influências: Elenco: moral +5 | Ribamar: moral +6 · forma sobe | Torcida: +1
 
+Defeat - América Mineiro 3 x 1 North
+"Breno Oliveira pondera após a derrota para o América Mineiro: “Ninguém aqui está feliz. Vamos ter calma para não errar de novo”. Pede calma e garante que o elenco está unido."
+Influências: Elenco: moral +3
+
+Defeat - Itabirito 1 x 0 North
+"“Derrota dói, mas não é o fim. A gente levanta já no próximo jogo”: Breno Oliveira pede calma depois da derrota para o Itabirito e garante que o elenco está unido."
+Influências: Elenco: moral +3
+
+Draw - North 1 x 1 Democrata-SI
+"Breno Oliveira pondera após o empate com o Democrata-SI: “Foi um jogo de dois tempos diferentes. O resultado acabou sendo justo”. Garante que o elenco está unido."
+Influências: Elenco: moral +2
+
 #Copa do Mundo FIFA#
 
 Victory - Austrália 1 x 2 Brasil
