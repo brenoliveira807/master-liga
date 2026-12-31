@@ -41,6 +41,7 @@ const ESCUDOS = {
   "Estados Unidos": "usa-national-team.football-logos.cc.png",
   "North": "brazil_north-esporte-clube_128x128.football-logos.cc.png",
   "Uberlândia": "brazil_uberlandia_128x128.football-logos.cc.png",
+  "Cruzeiro": "cruzeiro-recorte-coletiva.png",
   "Deportivo Alavés": "deportivo.football-logos.cc.png",
   "Deportivo de La Coruña": "deportivo-la-coruna.football-logos.cc.png",
   "Sabadell": "sabadell.football-logos.cc.png",
@@ -172,9 +173,25 @@ function lerRegistros(texto) {
         golsVisitante: Number(j[4]),
         visitante: j[5].trim(),
         resumo: "",
+        influencias: [],
         titulo: linha.includes("🏆")
       };
       atual.jogos.push(jogo);
+      continue;
+    }
+
+    // Pílulas da coletiva: "Influências: Elenco: moral +5 | Ribamar: moral +6 · forma sobe | Torcida: +1"
+    const infl = linha.match(/^Influ[eê]ncias?\s*:\s*(.+)$/i);
+    if (infl && jogo) {
+      jogo.influencias = infl[1].split("|").map(parte => {
+        const t = parte.trim();
+        const i = t.indexOf(":");
+        const nome = i >= 0 ? t.slice(0, i).trim() : t;
+        const efeito = i >= 0 ? t.slice(i + 1).trim() : "";
+        // negativo se o efeito tem número com "-" ou palavras de queda; senão positivo
+        const negativo = /(^|\s)[-−]\s*\d|\b(cai|caem|queda|desce|despenca|piora)\b/i.test(efeito);
+        return { nome, efeito, tom: negativo ? "neg" : "pos" };
+      }).filter(p => p.nome);
       continue;
     }
 
@@ -288,6 +305,18 @@ function jogoDe(j, i, equipe) {
   row.append(casa, placar, fora);
   linha.appendChild(row);
   bloco.appendChild(linha);
+
+  if (j.influencias && j.influencias.length) {
+    const pilulas = criarElemento("div", "pilulas");
+    pilulas.setAttribute("aria-label", "O que as respostas na coletiva mexeram no clube");
+    j.influencias.forEach(p => {
+      const el = criarElemento("span", `pilula pilula-${p.tom}`);
+      el.appendChild(criarElemento("span", "pilula-nome", p.nome));
+      if (p.efeito) el.appendChild(criarElemento("span", "pilula-efeito", p.efeito));
+      pilulas.appendChild(el);
+    });
+    bloco.appendChild(pilulas);
+  }
 
   if (j.resumo) {
     bloco.appendChild(criarElemento("div", "narrativa", j.resumo + (j.titulo ? " 🏆" : "")));

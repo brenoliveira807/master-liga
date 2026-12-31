@@ -525,6 +525,43 @@ a.aba:focus-visible {
   font-weight: 400;
 }
 
+/* Pílulas da coletiva de imprensa (influências das respostas do técnico) */
+.pilulas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 0 0;
+}
+
+.pilula {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--pilula-borda);
+  background: var(--pilula-fundo);
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.pilula-pos {
+  --pilula-borda: rgba(12, 189, 12, 0.5);
+  --pilula-fundo: rgba(12, 189, 12, 0.12);
+  --pilula-cor: #5BE05B;
+}
+
+.pilula-neg {
+  --pilula-borda: rgba(255, 0, 4, 0.5);
+  --pilula-fundo: rgba(255, 0, 4, 0.12);
+  --pilula-cor: #FF6B6E;
+}
+
+.pilula-nome { color: #FFF; font-weight: 600; }
+.pilula-efeito { color: var(--pilula-cor); font-weight: 400; }
+
 .narrativa {
   padding: 6px 0 0 4px;
   color: rgba(255, 255, 255, 0.45);

@@ -13,6 +13,10 @@ Draw - Real Madrid 4 x 4 Barcelona
 Victory - North 3 x 2 Uberlândia
 "Vitória na estréia!"
 
+Victory - North 1 x 0 Cruzeiro
+"Breno Oliveira exalta Ribamar após vitória sobre o Cruzeiro, divide o mérito com o elenco e garante que o grupo está unido!"
+Influências: Elenco: moral +5 | Ribamar: moral +6 · forma sobe | Torcida: +1
+
 #Copa do Mundo FIFA#
 
 Victory - Austrália 1 x 2 Brasil
