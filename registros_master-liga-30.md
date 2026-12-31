@@ -19,15 +19,15 @@ Victory - North 1 x 0 Cruzeiro
 Influências: Elenco: moral +5 | Ribamar: moral +6 · forma sobe | Torcida: +1
 
 Defeat - América Mineiro 3 x 1 North
-"Breno Oliveira pondera após a derrota para o América Mineiro: “Ninguém aqui está feliz. Vamos ter calma para não errar de novo”. Pede calma e garante que o elenco está unido."
+"Breno Oliveira pondera após a derrota para o América Mineiro: “Ninguém aqui está feliz. Vamos ter calma para não errar de novo”."
 Influências: Elenco: moral +3
 
 Defeat - Itabirito 1 x 0 North
-"“Derrota dói, mas não é o fim. A gente levanta já no próximo jogo”: Breno Oliveira pede calma depois da derrota para o Itabirito e garante que o elenco está unido."
+"“Derrota dói, mas não é o fim. A gente levanta já no próximo jogo”: Breno Oliveira pede calma depois da derrota para o Itabirito."
 Influências: Elenco: moral +3
 
 Draw - North 1 x 1 Democrata-SI
-"Breno Oliveira pondera após o empate com o Democrata-SI: “Foi um jogo de dois tempos diferentes. O resultado acabou sendo justo”. Garante que o elenco está unido."
+"Breno Oliveira pondera após o empate com o Democrata-SI: “Foi um jogo de dois tempos diferentes. O resultado acabou sendo justo”."
 Influências: Elenco: moral +2
 
 #Copa do Mundo FIFA#
