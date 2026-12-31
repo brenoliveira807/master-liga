@@ -439,6 +439,14 @@ a.aba:focus-visible {
 
 .pilulas[hidden] { display: none; }
 
+.pilulas.abrindo { animation: surgir 0.6s ease forwards; }
+.pilulas.fechando { animation: sumir 0.6s ease forwards; }
+
+@keyframes sumir {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: translateY(10px); }
+}
+
 .indicator {
   width: 2px;
   height: 64px;

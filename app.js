@@ -327,12 +327,18 @@ function jogoDe(j, i, equipe) {
     linha.setAttribute("aria-expanded", "false");
     linha.setAttribute("aria-controls", pilulas.id);
     const alternar = () => {
-      const abrir = pilulas.hidden;
-      document.querySelectorAll(".pilulas").forEach(p => { p.hidden = true; });
+      const abrir = pilulas.hidden || pilulas.classList.contains("fechando");
+      document.querySelectorAll(".pilulas:not([hidden])").forEach(p => { if (p !== pilulas) fecharPilulas(p); });
       document.querySelectorAll(".matches-row.expansivel").forEach(l => l.setAttribute("aria-expanded", "false"));
       if (abrir) {
+        pilulas.classList.remove("fechando");
         pilulas.hidden = false;
+        pilulas.classList.remove("abrindo");
+        void pilulas.offsetWidth;
+        pilulas.classList.add("abrindo");
         linha.setAttribute("aria-expanded", "true");
+      } else {
+        fecharPilulas(pilulas);
       }
     };
     linha.addEventListener("click", alternar);
@@ -345,6 +351,19 @@ function jogoDe(j, i, equipe) {
     bloco.appendChild(criarElemento("div", "narrativa", j.resumo + (j.titulo ? " 🏆" : "")));
   }
   return bloco;
+}
+
+// Fecha as pílulas com a mesma animação de entrada (surgir), ao contrário
+function fecharPilulas(p) {
+  if (p.hidden || p.classList.contains("fechando")) return;
+  p.classList.remove("abrindo");
+  p.classList.add("fechando");
+  p.addEventListener("animationend", () => {
+    if (p.classList.contains("fechando")) {
+      p.hidden = true;
+      p.classList.remove("fechando");
+    }
+  }, { once: true });
 }
 
 function tabelaDe(jogos, equipe) {
