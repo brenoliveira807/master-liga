@@ -416,6 +416,29 @@ a.aba:focus-visible {
   align-self: stretch;
 }
 
+.matches-row {
+  transition: background 0.2s;
+}
+
+.matches-row:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.matches-row.expansivel {
+  cursor: pointer;
+}
+
+.matches-row.expansivel[aria-expanded="true"] {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.matches-row:focus-visible {
+  outline: 2px solid #FFF;
+  outline-offset: 2px;
+}
+
+.pilulas[hidden] { display: none; }
+
 .indicator {
   width: 2px;
   height: 64px;

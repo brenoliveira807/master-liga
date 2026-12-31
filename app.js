@@ -318,7 +318,27 @@ function jogoDe(j, i, equipe) {
       if (p.efeito) el.appendChild(criarElemento("span", "pilula-efeito", p.efeito));
       pilulas.appendChild(el);
     });
+    pilulas.hidden = true;
+    pilulas.id = `pilulas-${i}`;
     bloco.appendChild(pilulas);
+    linha.classList.add("expansivel");
+    linha.tabIndex = 0;
+    linha.setAttribute("role", "button");
+    linha.setAttribute("aria-expanded", "false");
+    linha.setAttribute("aria-controls", pilulas.id);
+    const alternar = () => {
+      const abrir = pilulas.hidden;
+      document.querySelectorAll(".pilulas").forEach(p => { p.hidden = true; });
+      document.querySelectorAll(".matches-row.expansivel").forEach(l => l.setAttribute("aria-expanded", "false"));
+      if (abrir) {
+        pilulas.hidden = false;
+        linha.setAttribute("aria-expanded", "true");
+      }
+    };
+    linha.addEventListener("click", alternar);
+    linha.addEventListener("keydown", e => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); alternar(); }
+    });
   }
 
   if (j.resumo) {
