@@ -342,8 +342,9 @@ function tabelaDe(jogos, equipe) {
 
 // ---------- Estado e renderização ----------
 
-// Página inicial padrão: Barcelona, La Liga (se não existir, cai para a primeira disponível)
-const PADRAO = { equipe: "Barcelona", competicao: "La Liga" };
+// Página inicial padrão (se não existir, cai para a primeira disponível).
+// Cada temporada pode definir PADRAO_TEMPORADA no seu dados-XX.js; senão vale Barcelona, La Liga.
+const PADRAO = (typeof PADRAO_TEMPORADA !== "undefined") ? PADRAO_TEMPORADA : { equipe: "Barcelona", competicao: "La Liga" };
 
 const estado = {
   equipe: Math.max(0, EQUIPES.findIndex(e => e.rotulo === PADRAO.equipe)),

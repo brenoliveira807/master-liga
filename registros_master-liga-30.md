@@ -11,7 +11,8 @@ Draw - Real Madrid 4 x 4 Barcelona
 #Campeonato Mineiro#
 
 Victory - North 3 x 2 Uberlândia
-"Vitória na estréia!"
+"“Esse grupo tem caráter. Sofreu quando precisou e soube matar o jogo”: Breno Oliveira divide o mérito da vitória com o elenco e reparte os elogios a Josiel com o grupo."
+Influências: Elenco: moral +5 | Josiel: moral +1 | Diretoria: confiança +1 | Torcida: +1
 
 Victory - North 1 x 0 Cruzeiro
 "Breno Oliveira exalta Ribamar após vitória sobre o Cruzeiro, divide o mérito com o elenco e garante que o grupo está unido!"
