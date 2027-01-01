@@ -45,6 +45,8 @@ const ESCUDOS = {
   "América Mineiro": "america-mineiro-recorte-coletiva.png",
   "Itabirito": "itabirito-recorte-coletiva.png",
   "Democrata-SI": "democrata-si-recorte-coletiva.png",
+  "Villa Nova": "villa-nova-recorte-coletiva.png",
+  "URT": "urt-recorte-coletiva.png",
   "Deportivo Alavés": "deportivo.football-logos.cc.png",
   "Deportivo de La Coruña": "deportivo-la-coruna.football-logos.cc.png",
   "Sabadell": "sabadell.football-logos.cc.png",

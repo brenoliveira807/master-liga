@@ -30,6 +30,18 @@ Draw - North 1 x 1 Democrata-SI
 "Breno Oliveira pondera após o empate com o Democrata-SI: “Foi um jogo de dois tempos diferentes. O resultado acabou sendo justo”."
 Influências: Elenco: moral +2
 
+Draw - North 1 x 1 URT
+"Breno Oliveira diz que continua acreditando no time após empate com URT. Na entrevista coletiva, disse que continua acreditando no time e ponderou sobre o empate."
+Influências: Elenco: moral +3 | Torcida: -1
+
+Draw - North 0 x 0 Villa Nova
+"Depois do empate com Villa Nova, Breno Oliveira pondera sobre o empate. Na sala de imprensa, ponderou sobre o resultado, disse respeitar Villa Nova e falou em clima de trabalho."
+Influências: Diretoria: confiança +1
+
+Defeat - Villa Nova 2 x 1 North
+"Breno Oliveira diz após derrota para Villa Nova: “Futebol tem dessas. O importante é a reação”. Depois do jogo, pediu calma depois da derrota e falou em clima de trabalho."
+Influências: Elenco: moral +1
+
 #Copa do Mundo FIFA#
 
 Victory - Austrália 1 x 2 Brasil
