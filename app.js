@@ -311,36 +311,44 @@ function jogoDe(j, i, equipe) {
   linha.appendChild(row);
   bloco.appendChild(linha);
 
-  if (j.influencias && j.influencias.length) {
-    const pilulas = criarElemento("div", "pilulas");
-    pilulas.setAttribute("aria-label", "O que as respostas na coletiva mexeram no clube");
-    j.influencias.forEach(p => {
-      const el = criarElemento("span", `pilula pilula-${p.tom}`);
-      el.appendChild(criarElemento("span", "pilula-nome", p.nome));
-      if (p.efeito) el.appendChild(criarElemento("span", "pilula-efeito", p.efeito));
-      pilulas.appendChild(el);
-    });
-    pilulas.hidden = true;
-    pilulas.id = `pilulas-${i}`;
-    bloco.appendChild(pilulas);
+  const temPilulas = j.influencias && j.influencias.length;
+  if (temPilulas || j.resumo) {
+    const detalhes = criarElemento("div", "detalhes");
+    detalhes.hidden = true;
+    detalhes.id = `detalhes-${i}`;
+    if (temPilulas) {
+      const pilulas = criarElemento("div", "pilulas");
+      pilulas.setAttribute("aria-label", "O que as respostas na coletiva mexeram no clube");
+      j.influencias.forEach(p => {
+        const el = criarElemento("span", `pilula pilula-${p.tom}`);
+        el.appendChild(criarElemento("span", "pilula-nome", p.nome));
+        if (p.efeito) el.appendChild(criarElemento("span", "pilula-efeito", p.efeito));
+        pilulas.appendChild(el);
+      });
+      detalhes.appendChild(pilulas);
+    }
+    if (j.resumo) {
+      detalhes.appendChild(criarElemento("div", "narrativa", j.resumo + (j.titulo ? " 🏆" : "")));
+    }
+    bloco.appendChild(detalhes);
     linha.classList.add("expansivel");
     linha.tabIndex = 0;
     linha.setAttribute("role", "button");
     linha.setAttribute("aria-expanded", "false");
-    linha.setAttribute("aria-controls", pilulas.id);
+    linha.setAttribute("aria-controls", detalhes.id);
     const alternar = () => {
-      const abrir = pilulas.hidden || pilulas.classList.contains("fechando");
-      document.querySelectorAll(".pilulas:not([hidden])").forEach(p => { if (p !== pilulas) fecharPilulas(p); });
+      const abrir = detalhes.hidden || detalhes.classList.contains("fechando");
+      document.querySelectorAll(".detalhes:not([hidden])").forEach(p => { if (p !== detalhes) fecharDetalhes(p); });
       document.querySelectorAll(".matches-row.expansivel").forEach(l => l.setAttribute("aria-expanded", "false"));
       if (abrir) {
-        pilulas.classList.remove("fechando");
-        pilulas.hidden = false;
-        pilulas.classList.remove("abrindo");
-        void pilulas.offsetWidth;
-        pilulas.classList.add("abrindo");
+        detalhes.classList.remove("fechando");
+        detalhes.hidden = false;
+        detalhes.classList.remove("abrindo");
+        void detalhes.offsetWidth;
+        detalhes.classList.add("abrindo");
         linha.setAttribute("aria-expanded", "true");
       } else {
-        fecharPilulas(pilulas);
+        fecharDetalhes(detalhes);
       }
     };
     linha.addEventListener("click", alternar);
@@ -348,15 +356,11 @@ function jogoDe(j, i, equipe) {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); alternar(); }
     });
   }
-
-  if (j.resumo) {
-    bloco.appendChild(criarElemento("div", "narrativa", j.resumo + (j.titulo ? " 🏆" : "")));
-  }
   return bloco;
 }
 
-// Fecha as pílulas com a mesma animação de entrada (surgir), ao contrário
-function fecharPilulas(p) {
+// Fecha os detalhes (pílulas e comentário) com a animação de entrada ao contrário, em metade do tempo
+function fecharDetalhes(p) {
   if (p.hidden || p.classList.contains("fechando")) return;
   p.classList.remove("abrindo");
   p.classList.add("fechando");

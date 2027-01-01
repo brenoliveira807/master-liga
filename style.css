@@ -437,10 +437,10 @@ a.aba:focus-visible {
   outline-offset: 2px;
 }
 
-.pilulas[hidden] { display: none; }
+.detalhes[hidden] { display: none; }
 
-.pilulas.abrindo { animation: surgir 0.6s ease forwards; }
-.pilulas.fechando { animation: sumir 0.6s ease forwards; }
+.detalhes.abrindo { animation: surgir 0.6s ease forwards; }
+.detalhes.fechando { animation: sumir 0.3s ease forwards; }
 
 @keyframes sumir {
   from { opacity: 1; transform: none; }
