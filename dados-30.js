@@ -72,6 +72,16 @@ Victory - Atlético Mineiro 0 x 2 North
 "Depois da vitória sobre o Atlético Mineiro, Breno Oliveira lembra que tinha garantido a vitória. Na sala de imprensa, lembrou que tinha garantido a vitória, exaltou Ribamar e dividiu o mérito da vitória com o elenco."
 Influências: Elenco: moral +4 | Ribamar: moral +6 · forma sobe | Diretoria: confiança +1 | Torcida: +3
 
+#Brasileirão Série D#
+
+Draw - North 1 x 1 Brasiliense
+"Breno Oliveira pondera sobre o empate: “Foi um jogo de dois tempos diferentes. O resultado acabou sendo justo”. Na sala de imprensa, ponderou sobre o empate."
+Influências: Elenco: moral +2
+
+Victory - Betim 0 x 3 North
+"“Eu garanto. O torcedor pode vir que esse jogo é nosso”: Breno Oliveira garante a vitória sobre Tombense. Depois do jogo, garantiu a vitória sobre Tombense, exaltou Gabriel Barcelos Rossetto e dividiu o mérito da vitória com o elenco."
+Influências: Elenco: moral +4 | Gabriel Barcelos Rossetto: moral +6 · forma sobe | Torcida: +3 | Promessa: vencer Tombense · dia 19/04
+
 #Copa do Mundo FIFA#
 
 Victory - Austrália 1 x 2 Brasil
