@@ -70,6 +70,30 @@ Victory - Betim 0 x 3 North
 "“Eu garanto. O torcedor pode vir que esse jogo é nosso”: Breno Oliveira garante a vitória sobre Tombense. Depois do jogo, garantiu a vitória sobre Tombense, exaltou Gabriel Barcelos Rossetto e dividiu o mérito da vitória com o elenco."
 Influências: Elenco: moral +4 | Gabriel Barcelos Rossetto: moral +6 · forma sobe | Torcida: +3 | Promessa: vencer Tombense · dia 19/04
 
+Victory - North 1 x 0 Tombense
+"Breno Oliveira lembra que tinha garantido a vitória: “Eu disse que a gente ia ganhar. Conheço o grupo que eu tenho”. Depois do jogo, lembrou que tinha garantido a vitória, dividiu o mérito da vitória com o elenco e dividiu os elogios a Gabriel Barcelos Rossetto com o grupo."
+Influências: Elenco: moral +6 | Gabriel Barcelos Rossetto: moral +1 | Torcida: +3
+
+Victory - URT 0 x 4 North
+"Breno Oliveira divide o mérito da vitória com o elenco após vitória sobre URT. Depois do jogo, dividiu o mérito da vitória com o elenco, dividiu os elogios a Romarinho com o grupo e pregou cautela com a sequência de vitórias."
+Influências: Elenco: moral +5 | Romarinho: moral +1 | Diretoria: confiança +1 | Torcida: +1
+
+Victory - Sobradinho 0 x 2 North
+"Depois do 2 a 0, Breno Oliveira lembra que tinha garantido a vitória. Na entrevista coletiva, lembrou que tinha garantido a vitória, dividiu o mérito da vitória com o elenco e dividiu os elogios a Gabriel Barcelos Rossetto com o grupo."
+Influências: Elenco: moral +6 | Gabriel Barcelos Rossetto: moral +1 | Diretoria: confiança +1 | Torcida: +3
+
+Victory - Brasiliense 0 x 3 North
+"Depois do 3 a 0, Breno Oliveira exalta Ribamar. Na sala de imprensa, exaltou Ribamar, dividiu o mérito da vitória com o elenco e pregou cautela com a sequência de vitórias."
+Influências: Elenco: moral +3 | Ribamar: moral +6 · forma sobe | Diretoria: confiança +1 | Torcida: +1
+
+Victory - North 3 x 0 Betim
+"Depois da vitória sobre Betim, Breno Oliveira afirma: “Foi uma atuação de gala. O torcedor pode se orgulhar desse time”. Na entrevista coletiva, dividiu o mérito da vitória com o elenco, dividiu os elogios a Malcom com o grupo e pregou cautela com a sequência de vitórias."
+Influências: Elenco: moral +5 | Malcom: moral +1 | Diretoria: confiança +1 | Torcida: +1
+
+Victory - Tombense 0 x 2 North
+"Depois do 2 a 0, Breno Oliveira divide o mérito da vitória com o elenco. Depois do jogo, dividiu o mérito da vitória com o elenco, dividiu os elogios a Chay com o grupo e pregou cautela com a sequência de vitórias."
+Influências: Elenco: moral +5 | Chay: moral +1 | Diretoria: confiança +1 | Torcida: +1
+
 #Copa do Mundo FIFA#
 
 Victory - Austrália 1 x 2 Brasil
