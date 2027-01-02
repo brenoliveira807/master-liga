@@ -42,6 +42,24 @@ Defeat - Villa Nova 2 x 1 North
 "Breno Oliveira diz após derrota para Villa Nova: “Futebol tem dessas. O importante é a reação”. Depois do jogo, pediu calma depois da derrota e falou em clima de trabalho."
 Influências: Elenco: moral +1
 
+##Taça Inconfidência##
+
+Victory - Itabirito 1 x 2 North
+"Depois da vitória sobre Itabirito, Breno Oliveira avisa: “Pode anotar: vamos vencer”. Na sala de imprensa, garantiu a vitória sobre Itabirito, dividiu o mérito da vitória com o elenco e disse respeitar a cobrança da diretoria."
+Influências: Elenco: moral +4 | Diretoria: confiança +2 | Torcida: +3 | Promessa: vencer Itabirito · dia 21/02
+
+Victory - North 2 x 1 Itabirito
+"Breno Oliveira lembra que tinha garantido a vitória após vitória sobre Itabirito. Na sala de imprensa, lembrou que tinha garantido a vitória, dividiu o mérito da vitória com o elenco e dividiu os elogios a Gabriel Barcelos Rossetto com o grupo."
+Influências: Elenco: moral +6 | Gabriel Barcelos Rossetto: moral +1 | Torcida: +3
+
+Victory - North 3 x 1 Atlético Mineiro
+"“Fico feliz pelos jogadores. Eles se entregaram demais hoje”: Breno Oliveira divide o mérito da vitória com o elenco. Na entrevista coletiva, dividiu o mérito da vitória com o elenco e os elogios a Gabriel Barcelos Rossetto com o grupo."
+Influências: Elenco: moral +5 | Gabriel Barcelos Rossetto: moral +1 | Diretoria: confiança +1 | Torcida: +1
+
+Victory - Atlético Mineiro 0 x 2 North
+"Depois da vitória sobre o Atlético Mineiro, Breno Oliveira lembra que tinha garantido a vitória. Na sala de imprensa, lembrou que tinha garantido a vitória, exaltou Ribamar e dividiu o mérito da vitória com o elenco."
+Influências: Elenco: moral +4 | Ribamar: moral +6 · forma sobe | Diretoria: confiança +1 | Torcida: +3
+
 #Copa do Mundo FIFA#
 
 Victory - Austrália 1 x 2 Brasil

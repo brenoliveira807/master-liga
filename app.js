@@ -44,6 +44,7 @@ const ESCUDOS = {
   "Cruzeiro": "cruzeiro-recorte-coletiva.png",
   "América Mineiro": "america-mineiro-recorte-coletiva.png",
   "Itabirito": "itabirito-recorte-coletiva.png",
+  "Atlético Mineiro": "atletico-mineiro-recorte-coletiva.png",
   "Democrata-SI": "democrata-si-recorte-coletiva.png",
   "Villa Nova": "villa-nova-recorte-coletiva.png",
   "URT": "urt-recorte-coletiva.png",
@@ -160,6 +161,14 @@ function lerRegistros(texto) {
     const linha = bruta.trim();
     if (!linha) continue;
 
+    // Divisor de fase dentro da competição: ##Taça Inconfidência##
+    const d = linha.match(/^##\s*(.+?)\s*##\s*$/);
+    if (d && atual) {
+      atual.jogos.push({ resultado: "divisor", divisor: d[1], titulo: false, influencias: [] });
+      jogo = null;
+      continue;
+    }
+
     const s = linha.match(reSecao);
     if (s) {
       atual = { nome: s[1].trim().replace(/^"|"$/g, "").trim(), jogos: [] };
@@ -195,7 +204,8 @@ function lerRegistros(texto) {
         const efeito = i >= 0 ? t.slice(i + 1).trim() : "";
         // negativo se o efeito tem número com "-" ou palavras de queda; senão positivo
         const negativo = /(^|\s)[-−]\s*\d|\b(cai|caem|queda|desce|despenca|piora)\b/i.test(efeito);
-        return { nome, efeito, tom: negativo ? "neg" : "pos" };
+        const neutro = /^promessa/i.test(nome);
+        return { nome, efeito, tom: neutro ? "neu" : (negativo ? "neg" : "pos") };
       }).filter(p => p.nome);
       continue;
     }
@@ -214,14 +224,14 @@ const COMPETICOES = lerRegistros(REGISTROS_MD);
 // ---------- Filtros ----------
 
 function pertence(jogo, equipe) {
-  if (jogo.resultado === "final") return true;
+  if (jogo.resultado === "final" || jogo.resultado === "divisor") return true;
   return jogo.mandante.includes(equipe.identificador) || jogo.visitante.includes(equipe.identificador);
 }
 
 function jogosDaEquipe(competicao, equipe) {
   const filtrados = competicao.jogos.filter(j => pertence(j, equipe));
   // Jogos "Final" (sem a nossa equipe) só aparecem se a equipe jogou algo nessa competição
-  return filtrados.some(j => j.resultado !== "final") ? filtrados : [];
+  return filtrados.some(j => j.resultado !== "final" && j.resultado !== "divisor") ? filtrados : [];
 }
 
 function temaDa(competicao, idx) {
@@ -381,7 +391,15 @@ function tabelaDe(jogos, equipe) {
     return tabela;
   }
 
-  jogos.forEach((j, i) => tabela.appendChild(jogoDe(j, i, equipe)));
+  jogos.forEach((j, i) => {
+    if (j.divisor) {
+      const div = criarElemento("div", "divisor-fase", j.divisor);
+      div.style.setProperty("--i", i);
+      tabela.appendChild(div);
+    } else {
+      tabela.appendChild(jogoDe(j, i, equipe));
+    }
+  });
   return tabela;
 }
 
