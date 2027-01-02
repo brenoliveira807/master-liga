@@ -6,8 +6,8 @@ const EQUIPES_TEMPORADA = [
   { rotulo: "North Esporte Clube", identificador: "North" }
 ];
 
-// Página inicial desta temporada: sempre abre no North, Campeonato Mineiro
-const PADRAO_TEMPORADA = { equipe: "North Esporte Clube", competicao: "Campeonato Mineiro" };
+// Página inicial desta temporada: sempre abre no North, Brasileirão Série D
+const PADRAO_TEMPORADA = { equipe: "North Esporte Clube", competicao: "Brasileirão Série D" };
 
 const REGISTROS_MD = `
 # Registros - Master Liga 30

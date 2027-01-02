@@ -509,6 +509,21 @@ function render() {
   document.getElementById("nome-competicao").textContent =
     competicao.nome + (titulos ? " 🏆" : "");
 
+  // Dropdown de temporada (navega para a página da temporada escolhida)
+  const PAGINAS = [
+    { texto: "Temporada 2028", href: "temporada-2028.html" },
+    { texto: "Temporada 2029", href: "temporada-2029.html" },
+    { texto: "Temporada 2030", href: "index.html" }
+  ];
+  const paginaAtual = decodeURIComponent(location.pathname.split("/").pop() || "index.html");
+  const iTemp = Math.max(0, PAGINAS.findIndex(p => p.href === paginaAtual));
+  dropdown(
+    document.getElementById("dd-temporada"),
+    PAGINAS.map(p => ({ texto: p.texto })),
+    iTemp,
+    i => { if (i !== iTemp) location.href = PAGINAS[i].href; else fecharDropdowns(); }
+  );
+
   // Dropdowns de equipe e de competição, lado a lado acima do logo
   dropdown(
     document.getElementById("dd-equipe"),

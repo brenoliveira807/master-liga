@@ -188,7 +188,15 @@ body {
   .dropdown { min-width: 0; flex: 1 1 140px; }
 }
 
-/* Abas de temporada no topo */
+/* Seletor de temporada no topo, entre as linhas laterais */
+.temporada.abas { position: relative; z-index: 40; }
+.dd-temporada { flex: none; }
+
+@media (max-width: 720px) {
+  .dropdown.dd-temporada { flex: none; min-width: 180px; }
+}
+
+/* (abas antigas, sem uso) */
 .abas .line {
   flex: 1 1 0;
   width: auto;
